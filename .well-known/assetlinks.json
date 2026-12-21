@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.isnad.tasks",
+      "sha256_cert_fingerprints": [
+        "FA:6D:62:FB:99:2A:16:44:64:4E:FE:76:94:7B:E3:C1:5B:71:9E:05:F0:5B:75:82:38:44:01:49:DB:17:C0:F0"
+      ]
+    }
+  }
+]
