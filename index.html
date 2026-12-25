@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#292929">
+    <title>عبدالله عوض الحذق — مهندس برمجيات وأنظمة تقنية معلومات</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Cairo:wght@400;500;600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&family=Readex+Pro:wght@400;500;600;700&family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body class="selection:bg-[#ff7530] selection:text-black pb-24 lg:pb-0">
+
+    <!-- LIQUID-GLASS SVG DISPLACEMENT FILTER -->
+    <svg width="0" height="0" aria-hidden="true" style="position: fixed; pointer-events: none;">
+        <defs>
+            <filter id="liquid-glass-67" x="-5%" y="-35%" width="110%" height="170%" color-interpolation-filters="sRGB">
+                <feTurbulence type="fractalNoise" baseFrequency="0.015" numOctaves="2" result="noise" />
+                <feDisplacementMap in="SourceGraphic" in2="noise" scale="6" xChannelSelector="R" yChannelSelector="G" />
+            </filter>
+        </defs>
+    </svg>
+
+    <!-- ==========================================
+         1. SITE HEADER (.site-header)
+         ========================================== -->
+    <header class="site-header" id="site-header">
+        <div class="site-header__bar liquid-glass" id="header-bar">
+            <span class="site-header__glow"></span>
+
+            <div class="site-header__row">
+                <div class="site-header__start">
+                    <a class="site-header__brand" href="#home" aria-label="Home">
+                        <span class="site-header__mark site-header__mark-box" aria-hidden="true">
+                            <svg class="logo js-brand-logo" viewBox="0 0 240 99.7" aria-hidden="true">
+                                <path d="M64,0.2 L88,0.2 L132,99.5 L105,99.5 L76,30 L29,99.5 L0,99.5 Z M55,67 L87,67 L95,85 L43,85 Z M142,0.2 L166,0.2 L166,99.5 L142,99.5 Z M216,0.2 L240,0.2 L240,99.5 L216,99.5 Z M171,40 L211,40 L211,60 L171,60 Z"></path>
+                            </svg>
+                        </span>
+                        <span class="site-header__id">
+                            <span class="site-header__name">
+                                <b data-i18n="brand.name">عبدالله عواض الحاذق</b>
+                                <small data-i18n="brand.role">مهندس برمجيات وأنظمة تقنية معلومات</small>
+                            </span>
+                            <span class="site-header__tc">
+                                <small>TC</small>
+                                <span id="header-tc">00:00:00:00</span>
+                            </span>
+                        </span>
+                    </a>
+                </div>
+
+                <!-- Center Navigation -->
+                <nav class="site-header__nav" id="main-nav" aria-label="Main Navigation">
+                    <span class="site-header__lens" id="nav-lens" style="width: 0px; opacity: 0;"></span>
+                    <span class="site-header__rule" id="nav-rule" style="width: 48px; transform: translate3d(0px, 0px, 0px);"></span>
+                    <ul id="nav-list">
+                        <li class="site-header__item is-current" data-nav="home">
+                            <a class="site-header__link" href="#home"><span data-i18n="nav.home">الرئيسية</span></a>
+                        </li>
+                        <li class="site-header__item has-menu" data-nav="work" id="nav-item-work">
+                            <a class="site-header__link" href="#work"><span data-i18n="nav.work">المشاريع</span></a>
+                            <button type="button" class="site-header__chev" onclick="toggleHeaderPane('work')" aria-label="Work Menu">
+                                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+                            </button>
+                        </li>
+                        <li class="site-header__item has-menu" data-nav="services" id="nav-item-services">
+                            <a class="site-header__link" href="#services"><span data-i18n="nav.services">الخدمات</span></a>
+                            <button type="button" class="site-header__chev" onclick="toggleHeaderPane('services')" aria-label="Services Menu">
+                                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+                            </button>
+                        </li>
+                        <li class="site-header__item" data-nav="about">
+                            <a class="site-header__link" href="#about"><span data-i18n="nav.about">نبذة عني</span></a>
+                        </li>
+                        <li class="site-header__item" data-nav="store">
+                            <a class="site-header__link" href="#home-store">
+                                <span data-i18n="nav.store">المتجر</span>
+                                <svg class="w-3.5 h-3.5 flip-rtl opacity-70" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"/></svg>
+                            </a>
+                        </li>
+                        <li class="site-header__item" data-nav="generate">
+                            <a class="site-header__link text-[#ff7530]" href="#services" onclick="selectServiceShowcase(5)"><span data-i18n="nav.aiStudio">حلول الذكاء الاصطناعي</span></a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <!-- End Actions -->
+                <div class="site-header__end">
+                    <a class="hdr-icon-btn js-store-only hidden sm:inline-flex" href="#home-store" title="Store" aria-label="Store">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 8h14l1 13H4zM8.5 8V6.5a3.5 3.5 0 0 1 7 0V8"/></svg>
+                    </a>
+                    <button type="button" onclick="toggleLang()" class="hdr-icon-btn v-mono" id="lang-btn" title="Switch Language">EN</button>
+                    <button type="button" onclick="toggleTheme()" class="hdr-icon-btn" title="Toggle Dark/Light Theme">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" fill="currentColor" stroke="none"/>
+                        </svg>
+                    </button>
+                    <button type="button" onclick="toggleCart()" class="hdr-icon-btn site-header__cart js-store-only relative" aria-label="Cart">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+                            <path d="M4 7.4h16l-1.3 12A1.7 1.7 0 0 1 17 21H7a1.7 1.7 0 0 1-1.7-1.6z"/><path d="M8.6 7.4a3.4 3.4 0 0 1 6.8 0"/>
+                        </svg>
+                        <span id="cart-badge" class="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-[#ff7530] text-black v-mono text-[10px] font-bold flex items-center justify-center">0</span>
+                    </button>
+                    <button type="button" onclick="toggleMobileMenu()" id="mobile-menu-btn" class="hdr-icon-btn mmenu-btn" aria-label="Quick Menu" aria-expanded="false">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 7h16M4 12h16M4 17h10" stroke-linecap="round"/>
+                        </svg>
+                    </button>
+                    <a class="site-header__cta" href="#contact">
+                        <span data-i18n="nav.startProject">تواصل معي</span>
+                        <svg class="w-4 h-4 flip-rtl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <span class="site-header__progress" aria-hidden="true"><i id="header-progress-fill" style="--p: 0;"></i></span>
+        </div>
+
+        <!-- MOBILE QUICK MENU DROPDOWN (.mmenu) -->
+        <div class="mmenu" id="mobile-quick-menu">
+            <div class="grid grid-cols-2 gap-2 text-xs font-bold">
+                <a href="#home-store" onclick="closeMobileMenu()" class="js-store-only p-3 rounded-2xl bg-white/5 hover:bg-white/10 flex items-center gap-2.5">
+                    <span class="w-7 h-7 rounded-xl bg-[#ff7530]/15 text-[#ff7530] flex items-center justify-center">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 8h14l1 13H4zM8.5 8V6.5a3.5 3.5 0 0 1 7 0V8"/></svg>
+                    </span>
+                    <span data-i18n="nav.store">المتجر</span>
+                </a>
+                <a href="#clients" onclick="closeMobileMenu()" class="p-3 rounded-2xl bg-white/5 hover:bg-white/10 flex items-center gap-2.5">
+                    <span class="w-7 h-7 rounded-xl bg-[#ff7530]/15 text-[#ff7530] flex items-center justify-center">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+                    </span>
+                    <span data-i18n="clients.kicker">06 / المجالات والمبادرات</span>
+                </a>
+                <a href="#home-process" onclick="closeMobileMenu()" class="p-3 rounded-2xl bg-white/5 hover:bg-white/10 flex items-center gap-2.5">
+                    <span class="w-7 h-7 rounded-xl bg-[#ff7530]/15 text-[#ff7530] flex items-center justify-center">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 8v4l3 3"/><circle cx="12" cy="12" r="9"/></svg>
+                    </span>
+                    <span data-i18n="process.kicker">05 / طريقة العمل</span>
+                </a>
+                <a href="#services" onclick="selectServiceShowcase(5); closeMobileMenu();" class="p-3 rounded-2xl bg-white/5 hover:bg-white/10 flex items-center gap-2.5 text-[#ff7530]">
+                    <span class="w-7 h-7 rounded-xl bg-[#ff7530]/15 text-[#ff7530] flex items-center justify-center">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10.2 3.8c.7 4.3 2.9 6.5 7.2 7.2-4.3.7-6.5 2.9-7.2 7.2-.7-4.3-2.9-6.5-7.2-7.2 4.3-.7 6.5-2.9 7.2-7.2z"/></svg>
+                    </span>
+                    <span data-i18n="nav.aiStudio">حلول الذكاء الاصطناعي</span>
+                </a>
+            </div>
+            <div class="mt-2.5 pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+                <a href="#contact" onclick="closeMobileMenu()" class="flex-1 py-2.5 px-3 rounded-xl bg-[#ff7530] text-black text-xs font-black flex items-center justify-center gap-1.5">
+                    <span data-i18n="nav.startProject">تواصل معي</span>
+                    <svg class="w-3.5 h-3.5 flip-rtl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
+                </a>
+            </div>
+        </div>
+
+        <!-- HEADER MEGA MENU PANELS -->
+        <div class="site-header__menu liquid-glass p-4" id="header-mega-menu">
+            <div id="pane-work" class="hidden grid-cols-1 md:grid-cols-12 gap-4 items-center">
+                <div class="md:col-span-5 space-y-2">
+                    <button onclick="filterGallery('vertical'); closeHeaderPanes();" class="w-full flex items-center justify-between p-3 rounded-2xl bg-white/5 hover:bg-white/10 transition text-sm font-bold">
+                        <span class="flex items-center gap-2.5">
+                            <svg class="w-4 h-4 text-[#ff7530]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="7.5" y="3" width="9" height="18" rx="2"/></svg>
+                            <span data-i18n="nav.megaVertical">أنظمة وتطبيقات جوال</span>
+                        </span>
+                        <small id="mega-count-vertical" class="v-mono px-2 py-0.5 rounded bg-black/40 text-xs">4</small>
+                    </button>
+                    <button onclick="filterGallery('design'); closeHeaderPanes();" class="w-full flex items-center justify-between p-3 rounded-2xl bg-white/5 hover:bg-white/10 transition text-sm font-bold">
+                        <span class="flex items-center gap-2.5">
+                            <svg class="w-4 h-4 text-[#ff7530]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/></svg>
+                            <span data-i18n="nav.megaDesign">منصات ويب وذكاء اصطناعي</span>
+                        </span>
+                        <small id="mega-count-design" class="v-mono px-2 py-0.5 rounded bg-black/40 text-xs">4</small>
+                    </button>
+                    <a href="#work" onclick="closeHeaderPanes()" class="w-full flex items-center justify-between p-3 rounded-2xl bg-[#ff7530]/15 text-[#ff7530] hover:bg-[#ff7530]/25 transition text-sm font-bold">
+                        <span data-i18n="nav.megaAllWorks">جميع المشاريع</span>
+                        <svg class="w-4 h-4 flip-rtl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
+                    </a>
+                </div>
+                <a href="#home-work" onclick="closeHeaderPanes()" class="md:col-span-7 flex items-center gap-4 p-3 rounded-2xl bg-black/30 border border-white/10 hover:border-[#ff7530] transition group">
+                    <img src="./assets/projects/01-nalmio.jpg" class="w-24 h-20 rounded-xl object-cover" alt="Featured">
+                    <div>
+                        <small class="text-[11px] v-mono text-[#ff7530] block" data-i18n="nav.megaFeaturedKicker">المشروع المختار · FEATURED</small>
+                        <b class="text-sm sm:text-base group-hover:text-[#ff7530] transition" data-i18n="nav.megaFeaturedTitle">NALMIO / بُشراكم</b>
+                        <p class="text-xs opacity-60 mt-1" data-i18n="nav.megaFeaturedSub">تنفيذ متقدم · منصة تواصل بين المستفيدين والمؤسسات</p>
+                    </div>
+                </a>
+            </div>
+
+            <div id="pane-services" class="hidden">
+                <div id="pane-services-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==========================================
+         1.5 MOBILE PHONE HERO (#phone-home .phome)
+         ========================================== -->
+    <section id="phone-home" class="phome" aria-label="Mobile Home">
+        <div class="phome__hero">
+            <div class="phome__herobody">
+                <div class="phome__cam" aria-hidden="true">
+                    <img id="mobile-cam-img" src="./assets/mobile-laptop.png" alt="Modern Digital Laptop">
+                </div>
+                <div class="phome__copy">
+                    <p class="phome__kicker" data-i18n="brand.name">عبدالله عوض الحذق</p>
+                    <h1 class="phome__title">
+                        <span data-i18n="hero.line1Word1">هندسة</span>
+                        <span data-i18n="hero.line1Word2">برمجيات</span><br>
+                        <span data-i18n="hero.line2Highlight">موثوقة.</span>
+                    </h1>
+                    <p class="phome__role" data-i18n="hero.mobileRole">مهندس برمجيات وأنظمة تقنية معلومات</p>
+                </div>
+            </div>
+
+            <div class="phome__herobase">
+                <div class="phome__stub">
+                    <span data-i18n="brand.location">اليمن · مأرب</span>
+                </div>
+                <span class="phome__fillet" aria-hidden="true"></span>
+                <div class="phome__nook">
+                    <a class="phome__nookbtn js-ig-link" href="mailto:abunashoan3@gmail.com" target="_blank" rel="noreferrer" aria-label="Email">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                            <rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>
+                        </svg>
+                    </a>
+                    <a class="phome__nookbtn js-wa-link" href="https://wa.me/96772846289" target="_blank" rel="noreferrer" aria-label="WhatsApp">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M20.5 11.6a8.4 8.4 0 0 1-12.3 7.4L3.5 20.5l1.6-4.6a8.4 8.4 0 1 1 15.4-4.3z"></path>
+                            <path d="M8.9 8.4c.4-.1.8 0 1 .4l.7 1.4c.2.3.1.7-.1 1l-.5.5a5.6 5.6 0 0 0 2.6 2.6l.5-.5c.3-.3.6-.3 1-.2l1.4.7c.4.2.5.6.4 1-.2.8-1 1.4-1.9 1.3-3-.3-5.9-3.2-6.3-6.3-.1-.8.4-1.7 1.2-1.9z"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="phome__tiles">
+            <div class="phome__statcol">
+                <div class="phome__stat">
+                    <b id="stat-projects-mobile">12+</b>
+                    <span data-i18n="hero.stat1Label">سنوات خبرة موثقة</span>
+                </div>
+                <div class="phome__stat">
+                    <b id="stat-clients-mobile">8</b>
+                    <span data-i18n="hero.stat2Label">مشاريع ومجالات</span>
+                </div>
+            </div>
+            <button type="button" class="phome__reel" onclick="openReelModal()">
+                <span class="phome__play" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"></path></svg>
+                </span>
+                <span class="phome__reeln" data-i18n="hero.watchBtn">استعراض نبذة المشاريع</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         2. STUDIO HERO (.studio-hero)
+         ========================================== -->
+    <div class="hero-block">
+        <section id="home" class="studio-hero">
+            <div class="studio-hero__scene" aria-hidden="true">
+                <img id="hero-scene-img" src="https://www.alisharif.pro/images/studio-room-orange.png" alt="" onerror="this.style.display='none'">
+            </div>
+            <div class="studio-hero__shade" aria-hidden="true"></div>
+ 
+            <div class="max-w-7xl mx-auto w-full px-4 sm:px-8 relative z-10 my-auto pt-12">
+                <div class="grid grid-cols-1 lg:grid-cols-12 items-center">
+                    <div class="lg:col-span-6 lg:col-start-1 space-y-6 is-in relative z-20">
+                        <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-bold text-white/80">
+                            <i class="w-2 h-2 rounded-full bg-[#ff7530] animate-ping"></i>
+                            <span data-i18n="hero.avail">متاح للفرص الوظيفية والاستشارات · مفتوح للانتقال إلى السعودية</span>
+                        </span>
+
+                        <h1 id="hero-title" class="text-5xl sm:text-7xl xl:text-[82px] font-black leading-[1.08] tracking-tight">
+                            <span class="block text-[#141414] drop-shadow-[0_2px_18px_rgba(255,255,255,0.06)]" style="-webkit-text-stroke: 1px rgba(255,255,255,0.08);">
+                                <span class="word-stagger" style="--i:0" data-i18n="hero.line1Word1">هندسة</span>
+                                <span class="word-stagger" style="--i:1" data-i18n="hero.line1Word2">برمجيات</span>
+                            </span>
+                            <span class="block text-[#ff7530] drop-shadow-[0_10px_35px_rgba(255,117,48,0.28)]">
+                                <span class="word-stagger" style="--i:2" data-i18n="hero.line2Highlight">موثوقة.</span>
+                            </span>
+                        </h1>
+
+                        <p class="text-sm sm:text-base text-white/60 max-w-md leading-relaxed font-medium" data-i18n="hero.desc"></p>
+
+                        <div class="flex flex-wrap items-center gap-3.5 pt-2">
+                            <a href="#work" class="studio-hero__primary">
+                                <span data-i18n="hero.primaryBtn">شاهد المشاريع</span>
+                                <svg class="w-4 h-4 flip-rtl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+                            </a>
+                            <button type="button" onclick="openReelModal()" class="studio-hero__watch">
+                                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="currentColor"><path d="m9 5 11 7-11 7z"/></svg>
+                                <span data-i18n="hero.watchBtn">استعراض نبذة المشاريع</span>
+                            </button>
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-6 pt-6 max-w-md">
+                            <div>
+                                <strong id="stat-projects-desktop" class="text-2xl sm:text-3xl font-black v-mono text-white/85 block" dir="ltr">12+</strong>
+                                <span class="text-xs text-white/45" data-i18n="hero.stat1Label">سنوات خبرة موثقة</span>
+                            </div>
+                            <div>
+                                <strong id="stat-clients-desktop" class="text-2xl sm:text-3xl font-black v-mono text-white/85 block" dir="ltr">8</strong>
+                                <span class="text-xs text-white/45" data-i18n="hero.stat2Label">مشاريع ومجالات</span>
+                            </div>
+                            <div>
+                                <strong id="stat-years-desktop" class="text-2xl sm:text-3xl font-black v-mono text-white/85 block" dir="ltr">2014</strong>
+                                <span class="text-xs text-white/45" data-i18n="hero.stat3Label">بكالوريوس علوم حاسوب</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="studio-hero__person" id="hero-cutout" aria-hidden="true">
+                <img id="hero-cutout-img" src="./assets/abdullah-horse-cutout1.png"
+                     alt="Abdullah Awad Alhathiq"
+                     class="studio-hero__cutout">
+            </div>
+
+            <div class="max-w-7xl mx-auto w-full px-4 sm:px-6 relative z-20 mt-12">
+                <div class="liquid-glass p-2.5 sm:px-5 sm:py-3 flex flex-wrap items-center justify-between gap-2">
+                    <div class="flex flex-wrap items-center gap-1.5 sm:gap-3">
+                        <a href="#services" onclick="selectServiceShowcase(0)" class="px-3.5 py-2 rounded-full hover:bg-white/10 transition flex items-center gap-2 text-xs font-bold">
+                            <svg class="w-4 h-4 text-[#ff7530]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6z"/></svg>
+                            <strong data-i18n="hero.pill1">PHP / Laravel</strong>
+                        </a>
+                        <a href="#services" onclick="selectServiceShowcase(1)" class="px-3.5 py-2 rounded-full hover:bg-white/10 transition flex items-center gap-2 text-xs font-bold">
+                            <svg class="w-4 h-4 text-[#ff7530]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"/></svg>
+                            <strong data-i18n="hero.pill2">Flutter / Kotlin</strong>
+                        </a>
+                        <a href="#services" onclick="selectServiceShowcase(2)" class="px-3.5 py-2 rounded-full hover:bg-white/10 transition flex items-center gap-2 text-xs font-bold">
+                            <svg class="w-4 h-4 text-[#ff7530]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3c-4.4 0-8 1.3-8 3v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6c0-1.7-3.6-3-8-3z"/></svg>
+                            <strong data-i18n="hero.pill3">Oracle / SQL Server</strong>
+                        </a>
+                        <a href="#services" onclick="selectServiceShowcase(4)" class="px-3.5 py-2 rounded-full hover:bg-white/10 transition flex items-center gap-2 text-xs font-bold">
+                            <svg class="w-4 h-4 text-[#ff7530]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                            <strong data-i18n="hero.pill4">IT Ops / VPN / AI</strong>
+                        </a>
+                    </div>
+                    <a href="#home-work" class="text-xs v-mono opacity-75 hover:opacity-100 hover:text-[#ff7530] transition flex items-center gap-1.5 px-3 py-1">
+                        <span data-i18n="hero.scrollExplore">مرّر للاستكشاف</span>
+                        <span class="animate-bounce">↓</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ==========================================
+         3. FEATURED WORK STAGE (#home-work)
+         ========================================== -->
+    <section id="home-work" class="py-20 border-t border-white/10 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4 v-reveal">
+                <div>
+                    <span class="text-xs v-mono text-[#ff7530] uppercase tracking-widest block mb-2" data-i18n="featured.kicker">02 / مشاريع مميّزة</span>
+                    <h2 class="text-3xl sm:text-5xl font-black v-words">
+                        <span class="v-w" style="--i:0" data-i18n="featured.hWord1">مشاريع</span>
+                        <span class="v-w" style="--i:1" data-i18n="featured.hWord2">وحلول</span>
+                        <span class="v-w" style="--i:2" data-i18n="featured.hWord3">تقنية</span>
+                        <span class="v-w" style="--i:3" data-i18n="featured.hWord4">موثّقة.</span>
+                    </h2>
+                    <p class="text-sm sm:text-base opacity-70 mt-2" data-i18n="featured.sub"></p>
+                </div>
+                <a href="#work" class="px-5 py-2.5 rounded-full border border-white/15 hover:border-[#ff7530] text-xs font-bold transition self-start md:self-auto flex items-center gap-2">
+                    <span data-i18n="featured.allBtn">جميع المشاريع</span>
+                    <svg class="w-4 h-4 flip-rtl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
+                </a>
+            </div>
+
+            <div class="liquid-glass p-6 sm:p-10 relative overflow-hidden v-reveal v-fs" id="featured-stage">
+                <img id="fs-ambient-img" src="" alt="" class="absolute inset-0 w-full h-full object-cover opacity-20 blur-3xl pointer-events-none transition duration-700">
+
+                <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-6 space-y-5">
+                        <div class="flex items-center gap-2.5">
+                            <span id="fs-kicker" class="text-xs font-bold text-[#ff7530]"></span>
+                            <span class="px-2.5 py-0.5 rounded-full bg-white/10 v-mono text-xs" id="fs-shape">CASE</span>
+                        </div>
+
+                        <h3 id="fs-title" class="text-2xl sm:text-4xl font-black leading-tight transition-all duration-300"></h3>
+
+                        <div class="flex flex-wrap items-center gap-4 pt-2">
+                            <div class="flex items-baseline gap-2.5 bg-black/40 px-4 py-2.5 rounded-2xl border border-white/10">
+                                <span id="fs-odometer" class="v-odo text-2xl sm:text-3xl text-[#ff7530]">01</span>
+                                <div class="leading-tight">
+                                    <b class="text-xs block" data-i18n="featured.viewsUnit">حالة</b>
+                                    <small class="text-[10px] opacity-65" data-i18n="featured.viewsPlatform">موثّقة ضمن المسودة</small>
+                                </div>
+                                <span class="v-vu" aria-hidden="true">
+                                    <i class="on" style="--k:0"></i><i class="on" style="--k:1"></i><i class="on" style="--k:2"></i><i class="on" style="--k:3"></i>
+                                    <i class="on" style="--k:4"></i><i class="on" style="--k:5"></i><i class="on" style="--k:6"></i><i class="on" style="--k:7"></i>
+                                    <i class="on" style="--k:8"></i><i class="on" style="--k:9"></i><i class="on" style="--k:10"></i><i class="on" style="--k:11"></i>
+                                    <i class="on" style="--k:12"></i><i class="on" style="--k:13"></i><i class="on" style="--k:14"></i><i class="on peak" style="--k:15"></i>
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-wrap items-center gap-4 pt-3">
+                            <a id="fs-link" href="#work" class="px-6 py-3.5 rounded-full bg-[#ff7530] text-black font-black text-xs sm:text-sm flex items-center gap-2 hover:scale-105 transition shadow-lg">
+                                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg>
+                                <span data-i18n="featured.watchWorkBtn">تفاصيل المشروع</span>
+                            </a>
+                            <a href="#work" class="text-xs font-bold opacity-80 hover:opacity-100 hover:text-[#ff7530] flex items-center gap-1.5">
+                                <span data-i18n="featured.exploreWorksBtn">استكشف كل المشاريع</span>
+                                <svg class="w-4 h-4 flip-rtl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-6 flex justify-center">
+                        <div class="v-fs__frame" data-orient="v">
+                            <img id="fs-poster" src="" alt="" class="w-full h-full object-cover">
+                            <video id="fs-video" autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover"></video>
+                            <span id="fs-segs" class="v-fs__segs" aria-hidden="true"></span>
+                            <div class="absolute top-6 left-3 right-3 flex items-center justify-between text-[10px] v-mono z-20" dir="ltr">
+                                <span class="px-2.5 py-1 rounded-full bg-black/70 backdrop-blur-md text-emerald-400 flex items-center gap-1.5 border border-white/10">
+                                    <i class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></i>
+                                    <span data-i18n="featured.livePreviewBadge">موثّق</span>
+                                </span>
+                                <span class="px-2 py-0.5 rounded-md bg-black/70 backdrop-blur-md text-white border border-white/10">IT</span>
+                            </div>
+                            <span class="v-fs__c v-fs__c--a" aria-hidden="true"></span>
+                            <span class="v-fs__c v-fs__c--b" aria-hidden="true"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="v-fs__rail">
+                    <div id="fs-thumbs" class="v-fs__thumbs" role="tablist" aria-label="Featured Works"></div>
+                    <div class="flex items-center gap-2.5 v-mono text-xs shrink-0 ms-auto">
+                        <button id="fs-auto-btn" onclick="toggleFeaturedAutoLock()" class="px-2.5 py-1.5 rounded-full bg-white/5 hover:bg-white/15 border border-white/10 text-[10px] flex items-center gap-1.5 transition">
+                            <i id="fs-auto-dot" class="w-1.5 h-1.5 rounded-full bg-[#ff7530]"></i>
+                            <span id="fs-auto-label" data-i18n="featured.autoPlayOn">تلقائي</span>
+                        </button>
+                        <span id="fs-counter" class="px-2 font-bold">02<small class="opacity-55"> / 08</small></span>
+                        <button onclick="stepFeatured(-1)" class="w-9 h-9 rounded-full bg-white/5 hover:bg-[#ff7530] hover:text-black border border-white/10 flex items-center justify-center transition" aria-label="Previous">
+                            <svg class="w-4 h-4 flip-rtl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 6-6 6 6 6"/></svg>
+                        </button>
+                        <button onclick="stepFeatured(1)" class="w-9 h-9 rounded-full bg-white/5 hover:bg-[#ff7530] hover:text-black border border-white/10 flex items-center justify-center transition" aria-label="Next">
+                            <svg class="w-4 h-4 flip-rtl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 6 6 6-6 6"/></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         4. ALL WORK GALLERY (#work)
+         ========================================== -->
+    <section id="work" class="py-20 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between mb-10 gap-6 v-reveal">
+                <div>
+                    <span class="text-xs v-mono text-[#ff7530] uppercase tracking-widest block mb-2" data-i18n="gallery.kicker">جميع المشاريع · PROJECTS</span>
+                    <h2 class="text-3xl sm:text-5xl font-black" data-i18n="gallery.title">المشاريع والخبرات الموثقة.</h2>
+                    <p class="text-sm sm:text-base opacity-70 mt-2" data-i18n="gallery.sub"></p>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-4">
+                    <div class="px-4 py-2.5 rounded-2xl bg-black/30 border border-white/10">
+                        <small class="text-[10px] opacity-60 block" data-i18n="gallery.totalViewsLabel">إجمالي المشاريع الموثقة</small>
+                        <span id="gallery-total-views" class="v-mono font-black text-lg text-[#ff7530]">8</span>
+                    </div>
+
+                    <div class="flex items-center bg-black/35 p-1 rounded-full border border-white/10 text-xs font-bold">
+                        <button onclick="filterGallery('all')" id="gal-btn-all" class="gal-tab px-4 py-2 rounded-full bg-[#ff7530] text-black transition">
+                            <span data-i18n="gallery.filterAll">الكل</span> <small id="count-all" class="v-mono">8</small>
+                        </button>
+                        <button onclick="filterGallery('vertical')" id="gal-btn-vertical" class="gal-tab px-4 py-2 rounded-full opacity-75 hover:opacity-100 transition">
+                            <span data-i18n="gallery.filterVertical">تطبيقات وأنظمة</span> <small id="count-vertical" class="v-mono">4</small>
+                        </button>
+                        <button onclick="filterGallery('design')" id="gal-btn-design" class="gal-tab px-4 py-2 rounded-full opacity-75 hover:opacity-100 transition">
+                            <span data-i18n="gallery.filterDesign">ويب وذكاء اصطناعي</span> <small id="count-design" class="v-mono">4</small>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="gallery-grid" class="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5"></div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         5. SERVICES SECTION (#services)
+         ========================================== -->
+    <section id="services" class="v-root v-section py-20 border-t border-white/10" aria-labelledby="home-services-title">
+        <div id="home-services" class="max-w-7xl mx-auto px-4 sm:px-6 v-wrap">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4 v-sec-head">
+                <div>
+                    <span class="text-xs v-mono text-[#ff7530] uppercase tracking-widest block mb-2 v-kicker v-reveal is-in" data-i18n="services.kicker">04 / الكفاءات والخدمات</span>
+                    <h2 id="home-services-title" class="text-3xl sm:text-5xl font-black v-disp v-words is-in">
+                        <span><span class="v-w" style="--i:0" data-i18n="services.hWord1">المهارات</span></span>
+                        <span> <span class="v-w" style="--i:1" data-i18n="services.hWord2">الهندسية</span></span>
+                        <span> <span class="v-w" style="--i:2" data-i18n="services.hWord3">والتشغيلية</span></span>
+                        <span> <span class="v-w" style="--i:3" data-i18n="services.hWord4">المتكاملة.</span></span>
+                    </h2>
+                    <p class="text-sm sm:text-base opacity-70 mt-2 v-lead v-reveal is-in" style="--d:120ms" data-i18n="services.sub"></p>
+                </div>
+                <a class="px-5 py-2.5 rounded-full border border-white/15 hover:border-[#ff7530] text-xs font-bold transition self-start md:self-auto flex items-center gap-2 v-btn v-btn-ghost v-reveal is-in" href="#contact">
+                    <span data-i18n="services.exploreBtn">تواصل معي</span>
+                    <svg class="w-4 h-4 flip-rtl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg>
+                </a>
+            </div>
+
+            <div class="v-sx">
+                <div class="v-sx__grid" id="services-sx-grid"></div>
+                <p class="v-sx__hint v-reveal is-in">
+                    <svg class="v-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>
+                    <span data-i18n="services.hint">اضغط على أي مجال تقني لعرض التفاصيل والأدوات أدناه.</span>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         6. SHOWREEL BAND (#home-reel) & PROCESS TIMELINE (#home-process)
+         ========================================== -->
+    <section id="home-reel" class="py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <button type="button" onclick="openReelModal()" class="w-full h-64 sm:h-80 rounded-[31px] overflow-hidden relative group border border-white/15 shadow-2xl block text-start">
+                <div id="showreel-strip-grid" class="absolute inset-0 grid grid-cols-4 sm:grid-cols-8 opacity-65 group-hover:scale-105 transition duration-700"></div>
+                <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/45 to-black/30"></div>
+                <div class="relative z-10 h-full p-6 sm:p-10 flex flex-col justify-between">
+                    <span class="text-xl sm:text-3xl font-black text-white" data-i18n="showreel.bannerTitle">ملخص المشاريع والحلول التقنية.</span>
+                    <div class="flex items-center justify-between">
+                        <span class="w-16 h-16 rounded-full liquid-glass flex items-center justify-center text-[#ff7530] group-hover:scale-110 transition">
+                            <svg class="w-7 h-7" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg>
+                        </span>
+                        <div class="v-mono text-xs sm:text-sm text-white flex items-center gap-4">
+                            <span class="font-bold text-[#ff7530]" data-i18n="showreel.badge">PORTFOLIO 2026</span>
+                            <span data-i18n="showreel.duration">00:01:30:00</span>
+                        </div>
+                    </div>
+                </div>
+            </button>
+        </div>
+    </section>
+
+    <section id="home-process" class="py-20 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="mb-10 v-reveal">
+                <span class="text-xs v-mono text-[#ff7530] uppercase tracking-widest block mb-2" data-i18n="process.kicker">05 / طريقة العمل</span>
+                <h2 class="text-3xl sm:text-5xl font-black" data-i18n="process.title">من التطوير إلى التشغيل والأمان.</h2>
+            </div>
+
+            <div class="v-track" id="process-track" style="--p: 0;">
+                <div class="flex items-center justify-between text-xs v-mono mb-2">
+                    <span class="text-[#ff7530]">TIMELINE PLAYHEAD</span>
+                    <span id="process-tc">00:00:00:00</span>
+                </div>
+                <div class="v-track__ruler"><span class="v-track__fill"></span></div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                    <div class="liquid-glass p-6 rounded-3xl">
+                        <span class="v-mono text-xs text-[#ff7530] block mb-2" data-i18n="process.step1Num">01 · التطوير</span>
+                        <h3 class="text-lg font-black mb-2" data-i18n="process.step1Title">بناء التطبيقات</h3>
+                        <p class="text-xs opacity-75 leading-relaxed" data-i18n="process.step1Desc"></p>
+                    </div>
+                    <div class="liquid-glass p-6 rounded-3xl">
+                        <span class="v-mono text-xs text-[#ff7530] block mb-2" data-i18n="process.step2Num">02 · البيانات</span>
+                        <h3 class="text-lg font-black mb-2" data-i18n="process.step2Title">قواعد البيانات</h3>
+                        <p class="text-xs opacity-75 leading-relaxed" data-i18n="process.step2Desc"></p>
+                    </div>
+                    <div class="liquid-glass p-6 rounded-3xl">
+                        <span class="v-mono text-xs text-[#ff7530] block mb-2" data-i18n="process.step3Num">03 · التشغيل والأمان</span>
+                        <h3 class="text-lg font-black mb-2" data-i18n="process.step3Title">الشبكات وVPN</h3>
+                        <p class="text-xs opacity-75 leading-relaxed" data-i18n="process.step3Desc"></p>
+                    </div>
+                    <div class="liquid-glass p-6 rounded-3xl">
+                        <span class="v-mono text-xs text-[#ff7530] block mb-2" data-i18n="process.step4Num">04 · التسليم</span>
+                        <h3 class="text-lg font-black mb-2" data-i18n="process.step4Title">التنسيق والتدريب</h3>
+                        <p class="text-xs opacity-75 leading-relaxed" data-i18n="process.step4Desc"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         7. CLIENTS BENTO SCATTER GRID (#clients)
+         ========================================== -->
+    <section id="clients" class="v-root v-section py-20 border-t border-white/10" aria-labelledby="clients-title">
+        <div class="v-sg is-live" id="clients-sg">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 v-wrap v-sg__head">
+                <span class="text-xs v-mono text-[#ff7530] uppercase tracking-widest block v-kicker v-reveal is-in" data-i18n="clients.kicker">06 / المجالات والمبادرات</span>
+                <h2 id="clients-title" class="v-sg__title v-words is-in">
+                    <span><span class="v-w" style="--i:0" data-i18n="clients.hWord1">خبرة</span></span>
+                    <span> <span class="v-w" style="--i:1" data-i18n="clients.hWord2">عملية</span></span>
+                    <span> <span class="v-w" style="--i:2" data-i18n="clients.hWord3">ومشاريع</span></span>
+                    <span> <span class="v-w" style="--i:3" data-i18n="clients.hWord4">موثّقة.</span></span>
+                </h2>
+                <div class="v-sg__text v-lat" id="sg-finalcut-text" aria-hidden="true"></div>
+            </div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 v-wrap">
+                <ul class="v-sg__grid" id="sg-clients-grid" role="list" aria-label="Initiatives"></ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         8. DIGITAL STORE BANNER (#home-store) — Hidden when store: false in brand.json
+         ========================================== -->
+    <section id="home-store" class="py-20 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="liquid-glass p-8 sm:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center v-reveal">
+                <div class="lg:col-span-7 space-y-4">
+                    <span class="text-xs v-mono text-[#ff7530] uppercase tracking-widest" data-i18n="store.kicker">المتجر الرقمي</span>
+                    <h2 class="text-3xl sm:text-5xl font-black" data-i18n="store.title">منتجات رقمية.</h2>
+                    <p class="text-sm sm:text-base opacity-80 leading-relaxed" data-i18n="store.desc"></p>
+                    <div class="flex flex-wrap items-center gap-3 pt-2">
+                        <button onclick="addToCart('SyncCore + Master LUTs Pack', 75)" class="px-6 py-3.5 rounded-full bg-[#ff7530] text-black font-black text-xs sm:text-sm hover:scale-105 transition" data-i18n="store.prod1Btn">أضف للسلة</button>
+                        <button onclick="addToCart('Graphic Design Brand Kit', 39)" class="px-5 py-3.5 rounded-full bg-white/10 hover:bg-white/15 text-xs font-bold transition" data-i18n="store.prod2Btn">أضف للسلة</button>
+                    </div>
+                </div>
+                <div class="lg:col-span-5 space-y-3 bg-black/40 p-6 rounded-3xl border border-white/10 v-mono text-xs">
+                    <div class="flex items-center justify-between p-3 rounded-2xl bg-white/5">
+                        <span class="text-[#ff7530] font-bold">SYSTEM · ONLINE</span>
+                        <span class="v-bars">
+                            <i style="--i:0;--h:15px"></i><i style="--i:1;--h:12px"></i><i style="--i:2;--h:22px"></i><i style="--i:3;--h:9px"></i>
+                            <i style="--i:4;--h:24px"></i><i style="--i:5;--h:18px"></i><i style="--i:6;--h:14px"></i><i style="--i:7;--h:25px"></i>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         9. ABOUT (#about) & CONTACT WIZARD (#contact)
+         ========================================== -->
+    <section id="about" class="py-20 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <figure class="lg:col-span-5 relative rounded-[31px] overflow-hidden border border-white/15 aspect-[4/5] m-0">
+                <img id="about-portrait-img" src="./assets/abdullah-horse-cutout1.png" alt="Abdullah Awad Alhathiq" class="w-full h-full object-cover object-top">
+                <figcaption class="absolute bottom-4 left-4 right-4 px-4 py-2.5 rounded-2xl bg-black/75 backdrop-blur-md v-mono text-xs flex justify-between">
+                    <span>PORTRAIT / 01</span>
+                    <span class="text-[#ff7530]" data-i18n="brand.cityUpper">YEMEN · OPEN TO KSA</span>
+                </figcaption>
+            </figure>
+            <div class="lg:col-span-7 space-y-5">
+                <span class="text-xs v-mono text-[#ff7530] uppercase tracking-widest" data-i18n="about.kicker">03 / نبذة عني</span>
+                <h2 class="text-3xl sm:text-5xl font-black" data-i18n="about.title">الخبرة المهنية والمؤهلات العلمية.</h2>
+                <p class="text-base opacity-80 leading-relaxed" data-i18n="about.bio"></p>
+                <p class="text-lg font-bold text-[#ff7530]" data-i18n="about.quote"></p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 border-t border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-10">
+            <div class="lg:col-span-5 space-y-4">
+                <span class="text-xs v-mono text-[#ff7530] uppercase tracking-widest" data-i18n="contact.kicker">07 / التواصل</span>
+                <h2 class="text-3xl sm:text-5xl font-black" data-i18n="contact.title">تواصل معي.</h2>
+                <p class="text-sm sm:text-base opacity-75 leading-relaxed" data-i18n="contact.sub"></p>
+                <div class="space-y-2.5 pt-4">
+                    <a href="https://wa.me/96772846289" target="_blank" class="js-wa-link liquid-glass p-4 rounded-2xl flex items-center justify-between hover:border-[#ff7530] transition">
+                        <span class="text-xs opacity-70">WhatsApp</span>
+                        <b id="contact-wa-display" class="v-mono text-sm" dir="ltr">+967 777 284 6289</b>
+                    </a>
+                    <a href="mailto:abunashoan3@gmail.com" class="js-mail-link liquid-glass p-4 rounded-2xl flex items-center justify-between hover:border-[#ff7530] transition">
+                        <span class="text-xs opacity-70">Email</span>
+                        <b id="contact-mail-display" class="v-mono text-sm" dir="ltr">abunashoan3@gmail.com</b>
+                    </a>
+                </div>
+            </div>
+
+            <div class="lg:col-span-7 liquid-glass p-6 sm:p-10">
+                <div class="flex items-center justify-between mb-6 pb-4 border-b border-white/10">
+                    <span class="v-mono text-xs text-[#ff7530] font-bold">
+                        <span data-i18n="contact.stepLabel">الخطوة</span> <span id="wiz-num">1</span> <span data-i18n="contact.stepOf">من 2</span>
+                    </span>
+                    <div class="flex gap-1.5 w-32">
+                        <i class="h-1.5 flex-1 rounded-full bg-[#ff7530]"></i>
+                        <i id="wiz-bar-2" class="h-1.5 flex-1 rounded-full bg-white/15"></i>
+                    </div>
+                </div>
+
+                <div id="wiz-pane-1" class="space-y-4">
+                    <h3 class="text-lg font-black" data-i18n="contact.step1Heading">ما المجال الذي تود مناقشته؟</h3>
+                    <div id="wiz-options" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></div>
+                </div>
+
+                <div id="wiz-pane-2" class="hidden space-y-4">
+                    <h3 class="text-lg font-black" data-i18n="contact.step2Heading">تفاصيل التواصل والرسالة</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <input id="wiz-name" type="text" data-i18n-placeholder="contact.namePlaceholder" placeholder="الاسم / الجهة" class="w-full px-4 py-3 rounded-2xl bg-black/40 border border-white/15 text-sm">
+                        <input id="wiz-phone" type="tel" data-i18n-placeholder="contact.phonePlaceholder" placeholder="رقم التواصل" class="w-full px-4 py-3 rounded-2xl bg-black/40 border border-white/15 text-sm">
+                    </div>
+                    <textarea id="wiz-notes" rows="3" data-i18n-placeholder="contact.notesPlaceholder" placeholder="اكتب تفاصيل الوظيفة أو المشروع..." class="w-full p-4 rounded-2xl bg-black/40 border border-white/15 text-sm"></textarea>
+                </div>
+
+                <div class="mt-8 pt-4 border-t border-white/10 flex justify-between items-center">
+                    <button id="wiz-prev" onclick="stepWizard(-1)" class="hidden px-5 py-2.5 rounded-full border border-white/20 text-xs font-bold" data-i18n="contact.prevBtn">السابق</button>
+                    <button id="wiz-next" onclick="stepWizard(1)" class="ms-auto px-7 py-3.5 rounded-full bg-[#ff7530] text-black font-black text-xs sm:text-sm flex items-center gap-2">
+                        <span id="wiz-next-text" data-i18n="contact.nextBtn">التالي</span>
+                        <svg class="w-4 h-4 flip-rtl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 12h15m-6-6 6 6-6 6"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         10. FOOTER & MOBILE DOCK
+         ========================================== -->
+    <footer class="py-16 border-t border-white/10 bg-black/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="flex items-center justify-center gap-4 opacity-15 py-6 select-none">
+                <svg class="w-24 sm:w-36 fill-current js-brand-logo" viewBox="0 0 240 99.7"><path d="M64,0.2 L88,0.2 L132,99.5 L105,99.5 L76,30 L29,99.5 L0,99.5 Z M55,67 L87,67 L95,85 L43,85 Z M142,0.2 L166,0.2 L166,99.5 L142,99.5 Z M216,0.2 L240,0.2 L240,99.5 L216,99.5 Z M171,40 L211,40 L211,60 L171,60 Z"/></svg>
+                <span class="text-4xl sm:text-7xl font-black v-mono tracking-tighter" data-i18n="brand.nameEn">ABDULLAH ALHATHIQ</span>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-8 border-t border-white/10 text-xs v-mono opacity-75">
+                <div>
+                    <span data-i18n="footer.timePrefix">التوقيت المحلي (اليمن)</span>
+                    <b id="baghdad-clock" class="text-[#ff7530] mx-1">--:--:--</b> ·
+                    <span data-i18n="footer.availSuffix">مفتوح للفرص والانتقال إلى السعودية</span>
+                </div>
+                <button onclick="window.scrollTo({top:0, behavior:'smooth'})" class="hover:text-[#ff7530] transition" data-i18n="footer.backToTop">
+                    العودة إلى البداية · 00:00:00:00 ↑
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MOBILE BOTTOM DOCK (.mnav) -->
+    <nav class="mnav" id="mobile-bottom-nav" aria-label="Mobile Navigation">
+        <a href="#phone-home" data-mnav="home" class="mnav__link is-active">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 11.5 12 4l8 7.5V20h-5.5v-5.5h-5V20H4z"/></svg>
+            <span data-i18n="nav.home">الرئيسية</span>
+        </a>
+        <a href="#work" data-mnav="work" class="mnav__link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3 9.5h18"/></svg>
+            <span data-i18n="nav.work">المشاريع</span>
+        </a>
+        <div class="mnav__cta-wrap">
+            <a href="#contact" data-mnav="contact" class="mnav__cta" aria-label="Contact">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12h14"/></svg>
+            </a>
+        </div>
+        <a href="#services" data-mnav="services" class="mnav__link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="9" cy="9.5" r="4.8"/><circle cx="15" cy="9.5" r="4.8"/><circle cx="12" cy="14.6" r="4.8"/></svg>
+            <span data-i18n="nav.services">الخدمات</span>
+        </a>
+        <a href="#about" data-mnav="about" class="mnav__link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
+            <span data-i18n="nav.about">نبذة عني</span>
+        </a>
+    </nav>
+
+    <!-- CART BACKDROP & SIDE DRAWER -->
+    <div id="cart-backdrop" class="cart-backdrop" onclick="toggleCart()" aria-hidden="true"></div>
+    <aside id="cart-drawer" class="cart-drawer" aria-label="Shopping Cart">
+        <div class="flex-1 flex flex-col min-h-0">
+            <div class="flex items-center justify-between pb-4 border-b border-white/10">
+                <div class="flex items-center gap-2">
+                    <h2 class="font-black text-base" data-i18n="store.cartTitle">سلّتك</h2>
+                    <span id="cart-drawer-count" class="px-2 py-0.5 rounded-full bg-white/10 v-mono text-[11px]">0</span>
+                </div>
+                <button type="button" onclick="toggleCart()" class="w-8 h-8 rounded-full bg-white/5 hover:bg-white/15 flex items-center justify-center text-sm" aria-label="Close Cart">✕</button>
+            </div>
+            <div id="cart-list" class="py-5 space-y-2.5 text-xs overflow-y-auto flex-1">
+                <p class="opacity-60 text-center py-10" data-i18n="store.cartEmpty">سلّتك فارغة.</p>
+            </div>
+        </div>
+        <div class="pt-4 border-t border-white/10 space-y-3">
+            <div id="cart-summary-row" class="hidden items-center justify-between text-xs px-1">
+                <span class="opacity-70" id="cart-total-label">الإجمالي</span>
+                <strong id="cart-total-val" class="v-mono text-base font-black text-[#ff7530]">$0</strong>
+            </div>
+            <button type="button" onclick="checkoutWhatsApp()" class="w-full py-3.5 rounded-full bg-[#ff7530] text-black font-black text-xs" data-i18n="store.cartCheckout">إتمام الطلب عبر واتساب</button>
+        </div>
+    </aside>
+
+    <!-- SHOWREEL MODAL -->
+    <div id="reel-modal" class="fixed inset-0 z-50 bg-black/90 backdrop-blur-xl hidden items-center justify-center p-4">
+        <div class="max-w-4xl w-full liquid-glass p-4 overflow-hidden">
+            <div class="flex items-center justify-between pb-3 mb-3 border-b border-white/10 v-mono text-xs">
+                <span class="text-[#ff7530] font-bold" data-i18n="showreel.modalHeader">● PORTFOLIO 2026</span>
+                <button onclick="closeReelModal()" class="px-3 py-1 rounded-full bg-white/10" data-i18n="showreel.closeBtn">✕ إغلاق</button>
+            </div>
+            <video id="reel-video" controls class="w-full aspect-video rounded-2xl bg-black">
+                <source id="reel-video-src" src="https://assets.mixkit.co/videos/preview/mixkit-video-editing-on-a-computer-screen-41762-large.mp4" type="video/mp4">
+            </video>
+        </div>
+    </div>
+
+    <!-- ENTRY MODULE -->
+    <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

@@ -1,0 +1,388 @@
+/* ==========================================================================
+   THEME TOKENS & LIGHT/DARK MODE VARIABLES (src/styles/tokens.css)
+   ========================================================================== */
+:root {
+    --accent-h: 20.0deg;
+    --accent-s: 100.0%;
+    --accent-l: 59.4%;
+    --accent: #ff7530;
+    --accent-sec: #ff985a;
+    --accent-rgb: 255, 117, 48;
+    --accent-soft: rgba(var(--accent-rgb), 0.16);
+    --dark-page-bg: #292929;
+    --dark-page-bg-deep: #1c1c1c;
+    --dark-page-fg: #f5f3f1;
+    --light-page-bg: #f3f2ee;
+    --light-page-fg: #181818;
+    --page-bg: #292929;
+    --page-bg-deep: #1c1c1c;
+    --page-fg: #f5f3f1;
+    --muted-fg: rgba(245, 243, 241, 0.62);
+    --glass-radius: 31px;
+    --glass-blur: 57px;
+    --glass-border-alpha: 0.41;
+    --glass-glow: 0.34;
+    --motion-scale: 0.7;
+    --g-sat: 180%;
+    --font-ar: 'Cairo', sans-serif;
+    --font-lat: 'Inter', sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+}
+
+html[data-theme="light"] {
+    --page-bg: var(--light-page-bg, #f3f2ee);
+    --page-bg-deep: #e6e4de;
+    --page-fg: var(--light-page-fg, #181818);
+    --muted-fg: rgba(24, 24, 24, 0.68);
+    color-scheme: light;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--page-bg);
+    color: var(--page-fg);
+    font-family: var(--font-ar), var(--font-lat), sans-serif;
+    margin: 0;
+    overflow-x: hidden;
+    transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+.v-mono {
+    font-family: var(--font-mono), monospace;
+}
+
+html[dir="rtl"] .flip-rtl {
+    transform: scaleX(-1);
+}
+
+/* Dynamic Accent Overrides so Tailwind Utility Classes Follow --accent */
+.text-\[\#ff7530\] { color: var(--accent) !important; }
+.bg-\[\#ff7530\] { background-color: var(--accent) !important; }
+.bg-\[\#ff7530\]\/15 { background-color: rgba(var(--accent-rgb), 0.15) !important; }
+.bg-\[\#ff7530\]\/25 { background-color: rgba(var(--accent-rgb), 0.25) !important; }
+.bg-\[\#ff7530\]\/95 { background-color: rgba(var(--accent-rgb), 0.95) !important; }
+.border-\[\#ff7530\] { border-color: var(--accent) !important; }
+.hover\:text-\[\#ff7530\]:hover { color: var(--accent) !important; }
+.hover\:bg-\[\#ff7530\]:hover { background-color: var(--accent) !important; }
+.hover\:bg-\[\#ff7530\]\/25:hover { background-color: rgba(var(--accent-rgb), 0.25) !important; }
+.hover\:border-\[\#ff7530\]:hover { border-color: var(--accent) !important; }
+.hover\:border-\[\#ff7530\]\/60:hover { border-color: rgba(var(--accent-rgb), 0.6) !important; }
+.group:hover .group-hover\:text-\[\#ff7530\] { color: var(--accent) !important; }
+.group:hover .group-hover\:bg-\[\#ff7530\] { background-color: var(--accent) !important; }
+.selection\:bg-\[\#ff7530\] *::selection,
+.selection\:bg-\[\#ff7530\]::selection {
+    background-color: var(--accent) !important;
+    color: #000 !important;
+}
+
+/* ==========================================================================
+   COMPREHENSIVE DAYLIGHT / LIGHT MODE SYSTEM (html[data-theme="light"])
+   ========================================================================== */
+html[data-theme="light"] body {
+    background-color: var(--page-bg) !important;
+    color: var(--page-fg) !important;
+}
+
+/* 1. Glass Surfaces & Cards in Light Mode */
+html[data-theme="light"] .liquid-glass {
+    background: rgba(255, 255, 255, 0.85) !important;
+    border-color: rgba(0, 0, 0, 0.09) !important;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.95) !important;
+    color: var(--page-fg) !important;
+}
+
+/* 2. Borders & Section Dividers */
+html[data-theme="light"] .border-white\/10,
+html[data-theme="light"] .border-white\/15,
+html[data-theme="light"] .border-white\/20,
+html[data-theme="light"] .border-white\/25 {
+    border-color: rgba(0, 0, 0, 0.1) !important;
+}
+
+/* 3. Translucent Surfaces (Buttons, Pills, Containers) */
+html[data-theme="light"] .bg-white\/5 {
+    background-color: rgba(0, 0, 0, 0.045) !important;
+    color: #181818 !important;
+}
+html[data-theme="light"] .bg-white\/10,
+html[data-theme="light"] .bg-white\/15,
+html[data-theme="light"] .hover\:bg-white\/10:hover,
+html[data-theme="light"] .hover\:bg-white\/15:hover {
+    background-color: rgba(0, 0, 0, 0.08) !important;
+    color: #141414 !important;
+}
+html[data-theme="light"] .bg-black\/25,
+html[data-theme="light"] .bg-black\/30,
+html[data-theme="light"] .bg-black\/35,
+html[data-theme="light"] .bg-black\/40 {
+    background-color: rgba(255, 255, 255, 0.9) !important;
+    border-color: rgba(0, 0, 0, 0.1) !important;
+    color: #181818 !important;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.04) !important;
+}
+
+/* 4. Header & Navigation in Light Mode */
+html[data-theme="light"] .site-header__bar {
+    background: rgba(255, 255, 255, 0.88) !important;
+    border-color: rgba(0, 0, 0, 0.1) !important;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08) !important;
+}
+html[data-theme="light"] .site-header__name b,
+html[data-theme="light"] .site-header__link {
+    color: #161616 !important;
+}
+html[data-theme="light"] .site-header__name small {
+    color: rgba(22, 22, 22, 0.65) !important;
+}
+html[data-theme="light"] .site-header__mark svg.logo {
+    fill: var(--accent) !important;
+}
+html[data-theme="light"] .site-header__tc {
+    background: rgba(0, 0, 0, 0.05) !important;
+    border-color: rgba(0, 0, 0, 0.09) !important;
+    color: #181818 !important;
+}
+html[data-theme="light"] .site-header__lens {
+    background: rgba(0, 0, 0, 0.06) !important;
+    border-color: rgba(0, 0, 0, 0.1) !important;
+}
+html[data-theme="light"] .hdr-icon-btn,
+html[data-theme="light"] .account-trigger {
+    background: rgba(0, 0, 0, 0.05) !important;
+    border-color: rgba(0, 0, 0, 0.1) !important;
+    color: #181818 !important;
+}
+html[data-theme="light"] .hdr-icon-btn:hover {
+    border-color: var(--accent) !important;
+    color: var(--accent) !important;
+}
+html[data-theme="light"] .site-header__progress {
+    background: rgba(0, 0, 0, 0.08) !important;
+}
+
+/* 5. Desktop Studio Hero (#home) in Light Mode */
+html[data-theme="light"] .studio-hero {
+    background-color: #e8e6e0 !important;
+}
+html[data-theme="light"] .studio-hero__scene {
+    background:
+        linear-gradient(90deg,
+            rgba(var(--accent-rgb), 0.78) 0%,
+            rgba(var(--accent-rgb), 0.88) 18%,
+            rgba(var(--accent-rgb), 0.55) 33%,
+            rgba(235, 233, 227, 0.96) 41%,
+            #ebe9e3 100%) !important;
+}
+html[data-theme="light"] .studio-hero__shade {
+    background:
+        radial-gradient(circle at 22% 45%, rgba(var(--accent-rgb), 0.2), transparent 52%),
+        linear-gradient(180deg, rgba(255, 255, 255, 0.35) 0%, rgba(243, 242, 238, 0.1) 60%, rgba(243, 242, 238, 0.98) 100%) !important;
+}
+html[data-theme="light"] .studio-hero__logo-mark {
+    fill: #d8d5cd !important;
+    filter: drop-shadow(-2px 10px 24px rgba(0, 0, 0, 0.12)) !important;
+    stroke: rgba(0, 0, 0, 0.07) !important;
+}
+html[data-theme="light"] #hero-title > span:first-child {
+    color: #161616 !important;
+    -webkit-text-stroke: 0px transparent !important;
+    filter: none !important;
+}
+html[data-theme="light"] #home .text-white\/80,
+html[data-theme="light"] #home .text-white\/85 {
+    color: #161616 !important;
+}
+html[data-theme="light"] #home .text-white\/60 {
+    color: rgba(22, 22, 22, 0.78) !important;
+}
+html[data-theme="light"] #home .text-white\/45 {
+    color: rgba(22, 22, 22, 0.62) !important;
+}
+html[data-theme="light"] .studio-hero__primary {
+    background: #161616 !important;
+    color: #ffffff !important;
+    border-color: rgba(0, 0, 0, 0.2) !important;
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.16) !important;
+}
+html[data-theme="light"] .studio-hero__watch {
+    background: rgba(255, 255, 255, 0.88) !important;
+    color: #161616 !important;
+    border-color: rgba(0, 0, 0, 0.14) !important;
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.08) !important;
+}
+
+/* 6. Mobile Hero (#phone-home) in Light Mode */
+html[data-theme="light"] .phome {
+    background: var(--page-bg) !important;
+}
+html[data-theme="light"] .phome__nookbtn {
+    background: #ffffff !important;
+    border-color: rgba(0, 0, 0, 0.12) !important;
+    color: #181818 !important;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08) !important;
+}
+html[data-theme="light"] .phome__stat {
+    background: #ffffff !important;
+    border-color: rgba(0, 0, 0, 0.08) !important;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06) !important;
+}
+html[data-theme="light"] .phome__stat b {
+    color: #161616 !important;
+}
+html[data-theme="light"] .phome__stat > span {
+    color: rgba(22, 22, 22, 0.65) !important;
+}
+html[data-theme="light"] .phome__reel {
+    background: radial-gradient(circle at 82% 38%, rgba(var(--accent-rgb), 0.28) 0%, rgba(255, 245, 238, 0.95) 52%, #ffffff 100%) !important;
+    border-color: rgba(0, 0, 0, 0.1) !important;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.08) !important;
+}
+html[data-theme="light"] .phome__reeln {
+    color: #161616 !important;
+}
+
+/* 7. Featured Work Stage & Gallery Cards in Light Mode */
+html[data-theme="light"] #fs-ambient-img {
+    opacity: 0.12 !important;
+}
+html[data-theme="light"] .v-fs__rail {
+    border-top-color: rgba(0, 0, 0, 0.1) !important;
+}
+html[data-theme="light"] .v-fs__thumb {
+    border-color: rgba(0, 0, 0, 0.15) !important;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12) !important;
+}
+html[data-theme="light"] .bg-\[\#1c1c1c\]\/80 {
+    background-color: #ffffff !important;
+    color: #161616 !important;
+}
+html[data-theme="light"] .js-gal-card {
+    border-color: rgba(0, 0, 0, 0.1) !important;
+    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.07) !important;
+}
+
+/* 8. Services Grid & Inline Before/After Drawer (.v-sx) in Light Mode */
+html[data-theme="light"] .v-sx__card {
+    background: #ffffff !important;
+    border-color: rgba(0, 0, 0, 0.1) !important;
+    color: #161616 !important;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.06) !important;
+}
+html[data-theme="light"] .v-sx__card:hover {
+    border-color: rgba(var(--accent-rgb), 0.55) !important;
+    box-shadow: 0 18px 38px rgba(0, 0, 0, 0.1) !important;
+}
+html[data-theme="light"] .v-sx__img img {
+    opacity: 0.14 !important;
+}
+html[data-theme="light"] .v-sx__img::after {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.6) 0%, rgba(250, 249, 246, 0.92) 72%, rgba(255, 255, 255, 0.98) 100%) !important;
+}
+html[data-theme="light"] .v-sx__ic {
+    background: rgba(var(--accent-rgb), 0.12) !important;
+    border-color: rgba(var(--accent-rgb), 0.25) !important;
+}
+html[data-theme="light"] .v-sx__top .v-mono {
+    color: rgba(22, 22, 22, 0.5) !important;
+}
+html[data-theme="light"] .v-sx__body b {
+    color: #141414 !important;
+}
+html[data-theme="light"] .v-sx__body small {
+    color: rgba(22, 22, 22, 0.72) !important;
+}
+html[data-theme="light"] .v-sx__meta {
+    border-top-color: rgba(0, 0, 0, 0.08) !important;
+    color: rgba(22, 22, 22, 0.75) !important;
+}
+html[data-theme="light"] .v-sx__plus {
+    background: rgba(0, 0, 0, 0.05) !important;
+    border-color: rgba(0, 0, 0, 0.12) !important;
+    color: #161616 !important;
+}
+html[data-theme="light"] .v-sx__panel {
+    background: #ffffff !important;
+    border-color: rgba(var(--accent-rgb), 0.45) !important;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.12) !important;
+}
+html[data-theme="light"] .v-sx__title {
+    color: #141414 !important;
+}
+html[data-theme="light"] .v-sx__short {
+    color: rgba(22, 22, 22, 0.78) !important;
+}
+html[data-theme="light"] .v-sx__x {
+    background: rgba(0, 0, 0, 0.06) !important;
+    border-color: rgba(0, 0, 0, 0.12) !important;
+    color: #161616 !important;
+}
+html[data-theme="light"] .v-chip {
+    background: rgba(0, 0, 0, 0.045) !important;
+    border-color: rgba(0, 0, 0, 0.12) !important;
+    color: #181818 !important;
+}
+html[data-theme="light"] .v-chip:hover,
+html[data-theme="light"] .v-chip[aria-pressed="true"] {
+    background: rgba(var(--accent-rgb), 0.16) !important;
+    border-color: var(--accent) !important;
+    color: var(--accent) !important;
+}
+html[data-theme="light"] .v-sx__cols {
+    background: rgba(0, 0, 0, 0.035) !important;
+    border-color: rgba(0, 0, 0, 0.08) !important;
+}
+html[data-theme="light"] .v-sx__cols .text-white {
+    color: #141414 !important;
+}
+html[data-theme="light"] .v-sx__facts dt,
+html[data-theme="light"] .v-sx__works h4,
+html[data-theme="light"] .v-sx__hint {
+    color: rgba(22, 22, 22, 0.62) !important;
+}
+html[data-theme="light"] .v-sx__ctas {
+    border-top-color: rgba(0, 0, 0, 0.08) !important;
+}
+
+/* 9. Process Track, VU Meter & Clients Bento Grid in Light Mode */
+html[data-theme="light"] .v-track__ruler {
+    background: rgba(0, 0, 0, 0.1) !important;
+}
+html[data-theme="light"] .v-vu i {
+    background: rgba(0, 0, 0, 0.15) !important;
+}
+html[data-theme="light"] .v-sg__text {
+    color: rgba(0, 0, 0, 0.07) !important;
+}
+html[data-theme="light"] .v-sg__item {
+    border-color: rgba(0, 0, 0, 0.1) !important;
+    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.09) !important;
+}
+html[data-theme="light"] .v-sg__bento {
+    background: #ffffff !important;
+    border-color: rgba(var(--accent-rgb), 0.35) !important;
+}
+html[data-theme="light"] .v-sg__cta {
+    background: linear-gradient(145deg, rgba(var(--accent-rgb), 0.18), #ffffff) !important;
+    border-color: rgba(var(--accent-rgb), 0.45) !important;
+}
+html[data-theme="light"] .v-sg__cta b {
+    color: #141414 !important;
+}
+
+/* 10. Contact Form Inputs & Footer in Light Mode */
+html[data-theme="light"] input,
+html[data-theme="light"] textarea {
+    background-color: #ffffff !important;
+    border-color: rgba(0, 0, 0, 0.15) !important;
+    color: #161616 !important;
+}
+html[data-theme="light"] input::placeholder,
+html[data-theme="light"] textarea::placeholder {
+    color: rgba(22, 22, 22, 0.45) !important;
+}
+html[data-theme="light"] footer {
+    background-color: rgba(0, 0, 0, 0.04) !important;
+}

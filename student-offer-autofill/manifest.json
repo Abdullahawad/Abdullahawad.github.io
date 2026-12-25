@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Student Offer Autofill — تعبئة عروض الطلاب",
+  "description": "تعبئة تلقائية لنماذج عروض وخصومات الطلاب من بياناتك المحفوظة محليًا. Auto-fills student offer forms with your locally saved profile.",
+  "version": "1.0.0",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Student Offer Autofill"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ]
+}

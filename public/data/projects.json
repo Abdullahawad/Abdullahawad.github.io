@@ -1,0 +1,581 @@
+[
+  {
+    "id": "nalmio-boshrakom",
+    "code": "01",
+    "category": "platform",
+    "title": {
+      "ar": "NALMIO / بُشراكم",
+      "en": "NALMIO / BOSHRakom"
+    },
+    "subtitle": {
+      "ar": "منصة التواصل بين المستفيدين والمؤسسات",
+      "en": "Beneficiary & Institutional Communication Platform"
+    },
+    "status": {
+      "key": "pilot",
+      "label": {
+        "ar": "تنفيذ متقدم · جاهز للتجربة (عوائق قنوات حية)",
+        "en": "Advanced Implementation · Pilot Readiness (Live-Channel Blockers)"
+      }
+    },
+    "role": {
+      "ar": "تصميم وهندسة المنصة ومسارات المحادثة ولوحة الإدارة (قيد تأكيد الصياغة الرسمية للدور)",
+      "en": "Platform architecture, conversation workflow design, and admin dashboard (exact title to confirm)"
+    },
+    "problem": {
+      "ar": "تشتّت تواصل المستفيدين مع المؤسسات عبر قنوات متفرقة، وصعوبة تنظيم الطلبات وتحويل المحادثات ومتابعة حالتها بين الموظفين.",
+      "en": "Fragmented beneficiary communication across channels with no structured workflow for registering requests, assigning conversations, or tracking institutional follow-up."
+    },
+    "solution": {
+      "ar": "منصة تعتمد على المحادثة أولاً (Conversation-first) تربط المستفيدين بالمؤسسات عبر WhatsApp وTelegram، مدعومة بلوحة إدارة ويب، وتسجيل المستفيدين، ومسارات منظمة لتحويل المحادثة للموظف البشري (Human Handoff).",
+      "en": "A conversation-first platform connecting beneficiaries and institutions via WhatsApp and Telegram, backed by an administrative dashboard, beneficiary registration flows, and structured human-handoff workflows."
+    },
+    "stack": ["PHP", "Laravel", "WhatsApp API", "Telegram Bot", "REST APIs", "SQL", "Admin Dashboard"],
+    "achievements": [
+      {
+        "text": {
+          "ar": "إنجاز تنفيذ تقني متقدم يشمل مسارات تسجيل المستفيدين ولوحة إدارة المحادثات والتحويل البشري.",
+          "en": "Advanced engineering implementation covering beneficiary registration, conversation dashboard, and human handoff."
+        },
+        "verified": true
+      },
+      {
+        "text": {
+          "ar": "عدد المؤسسات المستفيدة والمستخدمين الفعليين وحالة تشغيل القنوات الحية.",
+          "en": "Number of served institutions, verified active users, and live channel status."
+        },
+        "verified": false
+      }
+    ],
+    "nextEvidence": {
+      "ar": [
+        "تأكيد حالة ربط القنوات الحية (WhatsApp / Telegram)",
+        "إضافة عدد المؤسسات أو المستخدمين الفعليين",
+        "إرفاق لقطات شاشة للوحة التحكم (بدون بيانات مستفيدين حقيقية)",
+        "إضافة رابط Demo أو Repository إن كان متاحاً"
+      ],
+      "en": [
+        "Confirm live WhatsApp / Telegram channel integration status",
+        "Add verified count of institutions or users",
+        "Attach dashboard screenshots (redacted, no beneficiary data)",
+        "Add demo or repository URL if permitted"
+      ]
+    },
+    "links": {
+      "demo": "",
+      "repo": "",
+      "external": ""
+    },
+    "images": []
+  },
+  {
+    "id": "ai-revenue-agent",
+    "code": "02",
+    "category": "ai",
+    "title": {
+      "ar": "AI Revenue Agent",
+      "en": "AI Revenue Agent"
+    },
+    "subtitle": {
+      "ar": "وكيل استقبال وحجوزات طبية بالذكاء الاصطناعي",
+      "en": "AI Medical Reception & Booking System"
+    },
+    "status": {
+      "key": "advanced",
+      "label": {
+        "ar": "تطوير متقدم · اجتاز مراجعة إصدار مع قيود",
+        "en": "Advanced Development · Release Review Passed with Limitations"
+      }
+    },
+    "role": {
+      "ar": "هندسة معمارية متعددة المستأجرين (Multi-tenant) ومسارات بوت Telegram وWebhooks ولوحة الاستقبال",
+      "en": "Multi-tenant architecture, Telegram bot & webhook workflows, and receptionist dashboard implementation"
+    },
+    "problem": {
+      "ar": "الضغط الكبير على فرق الاستقبال في حجز المواعيد والرد على استفسارات المرضى يدوياً، مع ضرورة عزل إعدادات وبيانات كل جهة طبية بشكل مستقل.",
+      "en": "High manual workload for medical reception teams handling patient inquiries and bookings, alongside the need for strict per-tenant isolation and configuration."
+    },
+    "solution": {
+      "ar": "نظام متعدد المؤسسات (Multi-tenant) يدير محادثات المرضى عبر Telegram باستخدام Webhooks، وينظم طلبات حجز المواعيد والتحويل إلى موظف بشري (Human Handoff)، مع لوحة استقبال مخصصة وبيئة تجربة.",
+      "en": "A multi-tenant solution handling Telegram patient conversations via webhooks, automating appointment requests and human handoff, supported by a dedicated receptionist dashboard and pilot environment."
+    },
+    "stack": ["Multi-Tenant", "Telegram Bot", "Webhooks", "AI Workflows", "REST APIs", "Dashboard UI"],
+    "achievements": [
+      {
+        "text": {
+          "ar": "اجتياز مراجعة إصدار أولية مع توثيق القيود الحالية وجاهزية بيئة التجربة.",
+          "en": "Passed release review with documented limitations and a working pilot environment."
+        },
+        "verified": true
+      },
+      {
+        "text": {
+          "ar": "الموافقة على المرحلة اللاحقة واختبار التحمل التشغيلي الكامل (Soak Validation) لا يزالان قيد الاستكمال.",
+          "en": "Later-phase authorization and full soak validation remain pending."
+        },
+        "verified": false
+      }
+    ],
+    "nextEvidence": {
+      "ar": [
+        "إضافة نتائج التجربة الميدانية المؤكدة وحجم الحجوزات",
+        "قياس تحسّن زمن الاستجابة مقارنة بالعمل اليدوي",
+        "تجهيز رابط Demo آمن خالٍ تماماً من بيانات المرضى"
+      ],
+      "en": [
+        "Add confirmed pilot outcomes and appointment volume",
+        "Measure response-time improvement vs manual handling",
+        "Provide a safe demo URL with synthetic data only (no patient data)"
+      ]
+    },
+    "links": {
+      "demo": "",
+      "repo": "",
+      "external": ""
+    },
+    "images": []
+  },
+  {
+    "id": "clearguard",
+    "code": "03",
+    "category": "mobile",
+    "title": {
+      "ar": "CLEARGuard",
+      "en": "CLEARGuard"
+    },
+    "subtitle": {
+      "ar": "تطبيق Android للحماية عبر VPN المحلي وإدارة المستندات",
+      "en": "Android Local VPN Protection & Document Platform"
+    },
+    "status": {
+      "key": "milestone",
+      "label": {
+        "ar": "مرحلة هندسية متقدمة · التوقيع والترخيص مؤجّلان",
+        "en": "Advanced Engineering Milestone · Signing & Licensing Deferred"
+      }
+    },
+    "role": {
+      "ar": "تطوير تطبيق Flutter ومكونات الحماية بـ Kotlin ولوحة الإدارة الويب بـ Next.js",
+      "en": "Flutter mobile development, Kotlin Android VPN engine integration, and Next.js admin console"
+    },
+    "problem": {
+      "ar": "حاجة مستخدمي Android إلى طبقة حماية خصوصية واتصال آمن محلياً على الجهاز دون التضحية بسرعة الاستخدام، مع إدارة منظمة للمستندات والإعدادات الموقّعة.",
+      "en": "Need for local-first Android privacy protection and DNS security combined with document workflows and controlled configuration/update management."
+    },
+    "solution": {
+      "ar": "تطبيق Android مبني بـ Flutter مع مسارات توزيع متعددة، ومحرك حماية بـ Kotlin يستفيد من قدرات Android VPN ونهج DNS-over-HTTPS، إلى جانب لوحة إدارة ويب مبنية بـ Next.js ومفاهيم إعدادات وتحديثات موقّعة.",
+      "en": "A Flutter Android app supporting distinct distribution modes, a Kotlin-based local VPN protection engine using DNS-over-HTTPS, paired with a Next.js admin console and signed configuration/update concepts."
+    },
+    "stack": ["Dart", "Flutter", "Android", "Kotlin", "VPN API", "DNS-over-HTTPS", "Next.js", "TypeScript"],
+    "achievements": [
+      {
+        "text": {
+          "ar": "إنجاز مرحلة هندسية متقدمة تربط تطبيق Flutter بمحرك حماية Kotlin ولوحة إدارة Next.js.",
+          "en": "Reached an advanced engineering milestone integrating Flutter, Kotlin VPN components, and a Next.js console."
+        },
+        "verified": true
+      },
+      {
+        "text": {
+          "ar": "متطلبات الإنتاج النهائي مثل توقيع الحزم (Signing) والترخيص مؤجّلة حالياً.",
+          "en": "Production items such as release signing and licensing were deferred."
+        },
+        "verified": false
+      }
+    ],
+    "nextEvidence": {
+      "ar": [
+        "إضافة نتائج اختبارات الحماية والأداء الفعلية",
+        "تحديد توافق إصدارات وأجهزة Android",
+        "إرفاق لقطات شاشة أو نسخة APK تجريبية"
+      ],
+      "en": [
+        "Add verified protection and DNS test results",
+        "Document compatible Android versions and devices",
+        "Attach screenshots or a staging APK/demo"
+      ]
+    },
+    "links": {
+      "demo": "",
+      "repo": "",
+      "external": ""
+    },
+    "images": []
+  },
+  {
+    "id": "commercespy",
+    "code": "04",
+    "category": "extension",
+    "title": {
+      "ar": "CommerceSpy",
+      "en": "CommerceSpy"
+    },
+    "subtitle": {
+      "ar": "إضافة Chrome لاستخبارات التجارة الإلكترونية",
+      "en": "E-commerce Intelligence Browser Extension"
+    },
+    "status": {
+      "key": "concept",
+      "label": {
+        "ar": "اتجاه تقني موثّق · التحقق التجاري مطلوب",
+        "en": "Documented Technical Direction · Commercial Validation Required"
+      }
+    },
+    "role": {
+      "ar": "تحديد البنية التقنية لإضافة Chrome Manifest V3 ومسارات البحث والمنافسة",
+      "en": "Chrome Manifest V3 extension architecture, product discovery & merchant intelligence workflows"
+    },
+    "problem": {
+      "ar": "استغراق التجار وقتاً طويلاً في البحث عن المنتجات ومراقبة المنافسين والأسعار وتقييم الفرص التجارية عبر منصات متفرقة.",
+      "en": "Time-consuming product discovery, competitive observation, and pricing research across fragmented e-commerce platforms."
+    },
+    "solution": {
+      "ar": "إضافة لمتصفح Chrome وفق معيار Manifest V3 تعتمد توجه المعالجة المحلية أولاً (Local-first) لتسهيل اكتشاف المنتجات وتحليل المنافسة والأسعار، مع استكشاف نماذج تحقيق دخل هجينة.",
+      "en": "A Chrome Manifest V3 extension with a local-first processing direction for product discovery, competitive and pricing intelligence, and hybrid affiliate/commerce monetization concepts."
+    },
+    "stack": ["Chrome MV3", "JavaScript", "TypeScript", "Local-First", "HTML/CSS"],
+    "achievements": [
+      {
+        "text": {
+          "ar": "توثيق الاتجاه التقني ونموذج العمل ومسارات استخبارات التجار ضمن Chrome MV3.",
+          "en": "Documented the technical architecture, local-first approach, and research workflows under Chrome MV3."
+        },
+        "verified": true
+      },
+      {
+        "text": {
+          "ar": "التحقق التجاري وتجربة التجار الفعليين وإدراج الإضافة في المتجر لم تُؤكّد بعد.",
+          "en": "Commercial validation, merchant pilots, and store listing remain to be confirmed."
+        },
+        "verified": false
+      }
+    ],
+    "nextEvidence": {
+      "ar": [
+        "تحديد المنصات المدعومة وقائمة الميزات المنفّذة فعلياً",
+        "إضافة نتائج تجربة مع تجار فعليين",
+        "إضافة رابط الإضافة أو فيديو عرض قصير"
+      ],
+      "en": [
+        "List supported e-commerce platforms and implemented features",
+        "Add pilot feedback from test merchants",
+        "Add store listing link or short demo video"
+      ]
+    },
+    "links": {
+      "demo": "",
+      "repo": "",
+      "external": ""
+    },
+    "images": []
+  },
+  {
+    "id": "dochaven",
+    "code": "05",
+    "category": "mobile",
+    "title": {
+      "ar": "DocHaven",
+      "en": "DocHaven"
+    },
+    "subtitle": {
+      "ar": "مساحة مكتبية ومستندات للهواتف مع دعم العربية RTL",
+      "en": "Mobile Office & Document Workspace (Arabic RTL)"
+    },
+    "status": {
+      "key": "concept",
+      "label": {
+        "ar": "نطاق ميزات موثّق · تأكيد حالة الإصدار التجاري",
+        "en": "Feature Scope Documented · Release Status to Confirm"
+      }
+    },
+    "role": {
+      "ar": "تصميم متطلبات المنتج ودعم العربية RTL وخصوصية المعالجة المحلية على الجهاز",
+      "en": "Product scoping, Arabic RTL requirements, and on-device privacy office workflows"
+    },
+    "problem": {
+      "ar": "ضعف دعم اللغة العربية والاتجاه من اليمين لليسار (RTL) في العديد من تطبيقات المستندات المكتبية على الجوال، مع مخاوف الخصوصية عند رفع الملفات لسحابة خارجية.",
+      "en": "Weak Arabic RTL support in mobile office apps and privacy concerns associated with uploading sensitive documents to external clouds."
+    },
+    "solution": {
+      "ar": "توجه لمنتج إنتاجية على الهواتف يركز على المعالجة المحلية على الجهاز لعرض وتحرير مستندات DOCX، وعرض وبحث ملفات XLSX والمعادلات، وقراءة PDF، مع استكشاف OCR والترجمة وأدوات الذكاء الاصطناعي.",
+      "en": "An on-device mobile productivity workspace targeting DOCX editing with Arabic RTL support, XLSX viewing/search/formulas, PDF reading, and exploratory OCR, translation, and AI-assisted document tools."
+    },
+    "stack": ["Flutter", "DOCX / RTL", "XLSX", "PDF", "On-Device Privacy", "OCR / AI Concepts"],
+    "achievements": [
+      {
+        "text": {
+          "ar": "تحديد نطاق الميزات المكتبية الأساسية ومتطلبات العربية RTL والخصوصية المحلية.",
+          "en": "Defined core document workspace scope, Arabic RTL requirements, and on-device privacy model."
+        },
+        "verified": true
+      },
+      {
+        "text": {
+          "ar": "تأكيد الصيغ المنفّذة فعلياً وحالة الإصدار التجاري النهائي.",
+          "en": "Final verification of implemented formats vs planned tools and commercial release status."
+        },
+        "verified": false
+      }
+    ],
+    "nextEvidence": {
+      "ar": [
+        "تمييز الميزات المنفّذة فعلياً وحذف أي ميزة مخططة فقط قبل النشر",
+        "إضافة لقطات شاشة لتجربة التحرير بالعربية RTL",
+        "إضافة رابط المتجر أو الأجهزة المدعومة"
+      ],
+      "en": [
+        "Separate implemented features from planned roadmap items",
+        "Attach screenshots demonstrating Arabic RTL editing",
+        "Add store link and supported device matrix"
+      ]
+    },
+    "links": {
+      "demo": "",
+      "repo": "",
+      "external": ""
+    },
+    "images": []
+  },
+  {
+    "id": "institutional-social-apps",
+    "code": "06",
+    "category": "platform",
+    "title": {
+      "ar": "تطبيقات الخدمات الاجتماعية والمؤسسية",
+      "en": "Institutional & Social-Service Applications"
+    },
+    "subtitle": {
+      "ar": "خبرة موثقة ضمن العمل الوظيفي (منذ فبراير 2017)",
+      "en": "Documented Institutional Experience (Since Feb 2017)"
+    },
+    "status": {
+      "key": "delivered",
+      "label": {
+        "ar": "خبرة مؤسسية موثقة في السيرة الذاتية",
+        "en": "Documented in Professional Experience (CV)"
+      }
+    },
+    "role": {
+      "ar": "مهندس برمجيات وتقنية معلومات — تطوير وصيانة وتنسيق سير العمل",
+      "en": "Software & IT Engineer — application development, maintenance, and workflow coordination"
+    },
+    "problem": {
+      "ar": "صعوبة وصول الفئات المستفيدة (بما فيها أعضاء هيئة التدريس) إلى الخدمات الاجتماعية والمؤسسية، والحاجة لتبسيط إجراءات التواصل والخدمة.",
+      "en": "Friction for beneficiary groups—including university faculty members—accessing social services and communicating with institutional teams."
+    },
+    "solution": {
+      "ar": "تطوير وصيانة حلول برمجية وتطبيقات خدمات مؤسسية تهدف لتبسيط الوصول للخدمات وتحسين التواصل مع المستفيدين، مع إدارة قواعد البيانات والنسخ الاحتياطي.",
+      "en": "Developed and maintained institutional service applications to simplify access and improve communication, supported by database administration and backup procedures."
+    },
+    "stack": ["PHP", "Laravel", "Oracle DB", "SQL Server", "Firebase", "IT Operations"],
+    "achievements": [
+      {
+        "text": {
+          "ar": "مذكورة ضمن الخبرة المهنية الموثقة منذ فبراير 2017 في تطوير وصيانة الأنظمة المؤسسية.",
+          "en": "Documented in formal professional experience since February 2017."
+        },
+        "verified": true
+      },
+      {
+        "text": {
+          "ar": "إضافة أسماء الجهات والمسميات الوظيفية الرسمية وأعداد المستفيدين المسموح بنشرها.",
+          "en": "Add permitted employer names, official titles, and beneficiary counts."
+        },
+        "verified": false
+      }
+    ],
+    "nextEvidence": {
+      "ar": [
+        "إضافة أسماء الجهات والتواريخ الدقيقة وفق السجلات الوظيفية",
+        "إضافة أثر قابل للقياس (مثل توفير وقت المعالجة أو عدد الطلبات)"
+      ],
+      "en": [
+        "Insert verified employer names and dates",
+        "Add measurable operational impact (if permitted to disclose)"
+      ]
+    },
+    "links": {
+      "demo": "",
+      "repo": "",
+      "external": ""
+    },
+    "images": []
+  },
+  {
+    "id": "electronic-field-survey",
+    "code": "07",
+    "category": "platform",
+    "title": {
+      "ar": "أنظمة المسح الميداني الإلكتروني",
+      "en": "Electronic Field-Survey Solutions"
+    },
+    "subtitle": {
+      "ar": "جمع البيانات وتنظيم الخدمات والتدريب (خبرة CV)",
+      "en": "Field Data Collection & Training Workflows (CV)"
+    },
+    "status": {
+      "key": "delivered",
+      "label": {
+        "ar": "خبرة مؤسسية موثقة في السيرة الذاتية",
+        "en": "Documented in Professional Experience (CV)"
+      }
+    },
+    "role": {
+      "ar": "مهندس برمجيات وتقنية معلومات — تطوير وصيانة وتدريب المستخدمين",
+      "en": "Software & IT Engineer — development, maintenance, and user training evaluation"
+    },
+    "problem": {
+      "ar": "أخطاء وبطء جمع البيانات الميدانية بالوسائل التقليدية، والحاجة لربطها بسير عمل منظم وبرامج تدريب وتقييم.",
+      "en": "Inefficiencies in manual field-survey collection and the need for structured digital workflows backed by training and trainee evaluation."
+    },
+    "solution": {
+      "ar": "العمل على حلول برمجية للمسح الميداني الإلكتروني، مع إعداد المواد التدريبية، وتنظيم سير الخدمات، وتصميم قواعد البيانات وإجراءات النسخ الاحتياطي.",
+      "en": "Worked on electronic field-survey software solutions alongside service workflow organization, training materials, trainee evaluation, and database backup/recovery procedures."
+    },
+    "stack": ["Web & Mobile", "Flutter", "Laravel", "SQL Server", "Oracle DB", "Backup & Recovery"],
+    "achievements": [
+      {
+        "text": {
+          "ar": "تنفيذ وصيانة حلول مسح ميداني إلكتروني وإجراءات حماية البيانات من الفقدان.",
+          "en": "Developed and maintained field-survey applications with backup and recovery procedures."
+        },
+        "verified": true
+      },
+      {
+        "text": {
+          "ar": "إضافة أرقام الاستبيانات المنجزة أو عدد المتدربين الموثق.",
+          "en": "Add verified survey volumes or trainee counts."
+        },
+        "verified": false
+      }
+    ],
+    "nextEvidence": {
+      "ar": [
+        "إضافة عدد الدورات أو المتدربين أو المسوحات الميدانية إن أمكن",
+        "توضيح الأدوات المستخدمة لكل مسح بدقة"
+      ],
+      "en": [
+        "Add verified counts of surveys or training cohorts if allowed",
+        "Specify exact stack used per field deployment"
+      ]
+    },
+    "links": {
+      "demo": "",
+      "repo": "",
+      "external": ""
+    },
+    "images": []
+  },
+  {
+    "id": "personal-info-protection",
+    "code": "08",
+    "category": "mobile",
+    "title": {
+      "ar": "تطبيقات حماية المعلومات الشخصية",
+      "en": "Personal Information Protection Applications"
+    },
+    "subtitle": {
+      "ar": "آليات تقنية لحماية البيانات والوصول (خبرة CV)",
+      "en": "Technical Mechanisms for Data Protection & Security (CV)"
+    },
+    "status": {
+      "key": "delivered",
+      "label": {
+        "ar": "خبرة مؤسسية موثقة في السيرة الذاتية",
+        "en": "Documented in Professional Experience (CV)"
+      }
+    },
+    "role": {
+      "ar": "المساهمة في تطوير التطبيقات وآليات الحماية وإدارة صلاحيات الوصول",
+      "en": "Contributed to application development, protection mechanisms, and access-rights administration"
+    },
+    "problem": {
+      "ar": "تزايد مخاطر التهديدات السيبرانية والوصول غير المصرح به للبيانات الشخصية والمؤسسية.",
+      "en": "Growing cyber-threat exposure and risk of unauthorized access to personal and institutional records."
+    },
+    "solution": {
+      "ar": "المساهمة في بناء تطبيقات وآليات تقنية لحماية المعلومات الشخصية، ودعم حماية الأجهزة الطرفية (Antivirus / Firewall)، وإدارة صلاحيات المستخدمين والوصول الآمن عبر VPN.",
+      "en": "Contributed to personal information protection applications, endpoint protection controls (antivirus/firewall), user access rights administration, and secure VPN connectivity."
+    },
+    "stack": ["Endpoint Security", "VPN Access", "Access Control", "Firewall", "Backup & Recovery"],
+    "achievements": [
+      {
+        "text": {
+          "ar": "خبرة عملية موثقة في إدارة صلاحيات المستخدمين والـ VPN وحماية الأجهزة الطرفية.",
+          "en": "Documented operational experience in access rights, VPN administration, and endpoint security."
+        },
+        "verified": true
+      }
+    ],
+    "nextEvidence": {
+      "ar": [
+        "إضافة ملخص عام آمن للمنهجية الأمنية (دون كشف أي بيانات سرية أو بنية حساسة)"
+      ],
+      "en": [
+        "Add a safe, high-level architecture summary without exposing sensitive infrastructure details"
+      ]
+    },
+    "links": {
+      "demo": "",
+      "repo": "",
+      "external": ""
+    },
+    "images": []
+  },
+  {
+    "id": "ai-research-rasd-initiatives",
+    "code": "09",
+    "category": "concept",
+    "title": {
+      "ar": "مبادرات إضافية (رصد 360 · إطار بحث علمي · AN Digital)",
+      "en": "Additional Initiatives (Rasd 360 · Multi-Agent Research · AN Digital)"
+    },
+    "subtitle": {
+      "ar": "تصورات ومفاهيم في الذكاء الاصطناعي والحلول الرقمية",
+      "en": "AI-Enabled & Digital Agency Concepts"
+    },
+    "status": {
+      "key": "concept",
+      "label": {
+        "ar": "مفاهيم ومقترحات أولية (Concept Stage)",
+        "en": "Concept / Proposal Stage"
+      }
+    },
+    "role": {
+      "ar": "صياغة المفاهيم التقنية وتصميم مسارات العمل متعددة الوكلاء",
+      "en": "Concept architecture and multi-agent workflow design"
+    },
+    "problem": {
+      "ar": "الحاجة لتجميع وتحليل المعلومات الإقليمية، وأتمتة مراحل البحث العلمي، وتوفير باقة حلول رقمية متكاملة للمؤسسات.",
+      "en": "Need for structured media/regional monitoring, systematic research automation, and integrated digital agency offerings."
+    },
+    "solution": {
+      "ar": "ثلاث مبادرات مفاهيمية: (1) رصد 360 لجمع ومقارنة وتلخيص التطورات في اليمن والبحر الأحمر، (2) إطار بحث علمي متعدد الوكلاء لمراجعة الأدبيات وتوليد الفرضيات والتحقق المستقل، (3) وكالة AN Digital Solutions لتقديم المواقع والتطبيقات والـ ERP وحلول الذكاء الاصطناعي.",
+      "en": "Three concept initiatives: (1) Rasd 360 media monitoring for Yemen and the Red Sea region, (2) Multi-Agent Scientific Research Framework for literature review, hypothesis generation, and independent verification, and (3) AN Digital Solutions digital agency concept."
+    },
+    "stack": ["AI Agents", "Prompt Engineering", "ERP / CMS Concepts", "Media Monitoring", "Analytics"],
+    "achievements": [
+      {
+        "text": {
+          "ar": "مفاهيم موثقة ضمن قسم المبادرات الإضافية في مسودة الـ Portfolio.",
+          "en": "Documented under Additional Initiatives in the working-draft portfolio."
+        },
+        "verified": true
+      }
+    ],
+    "nextEvidence": {
+      "ar": [
+        "نقل أي مبادرة تتحول إلى نموذج أولي (Prototype) إلى قسم المشاريع الأساسية مع إرفاق الأدلة"
+      ],
+      "en": [
+        "Promote any initiative that reaches prototype/MVP stage with live evidence"
+      ]
+    },
+    "links": {
+      "demo": "",
+      "repo": "",
+      "external": ""
+    },
+    "images": []
+  }
+]

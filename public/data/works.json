@@ -1,0 +1,138 @@
+[
+  {
+    "id": "01",
+    "title": {
+      "ar": "NALMIO / بُشراكم",
+      "en": "NALMIO / BOSHRakom"
+    },
+    "sub": {
+      "ar": "منصة تواصل مؤسسي · تنفيذ متقدم (جاهز للتجربة)",
+      "en": "Institutional Communication Platform · Pilot Readiness"
+    },
+    "views": "01",
+    "type": "design",
+    "aspect": "WEB",
+    "poster": "./assets/projects/01-nalmio.jpg",
+    "link": "#contact",
+    "video": "https://assets.mixkit.co/videos/preview/mixkit-woman-posing-in-neon-light-41745-large.mp4"
+  },
+  {
+    "id": "02",
+    "title": {
+      "ar": "AI Revenue Agent",
+      "en": "AI Revenue Agent"
+    },
+    "sub": {
+      "ar": "وكيل استقبال وحجوزات طبية · تطوير متقدم (Multi-Tenant)",
+      "en": "AI Medical Reception & Booking · Multi-Tenant"
+    },
+    "views": "02",
+    "type": "design",
+    "aspect": "AI",
+    "poster": "./assets/projects/02-ai-agent.jpg",
+    "link": "#contact",
+    "video": "https://assets.mixkit.co/videos/preview/mixkit-sports-car-driving-in-the-city-at-night-41566-large.mp4"
+  },
+  {
+    "id": "03",
+    "title": {
+      "ar": "CLEARGuard",
+      "en": "CLEARGuard"
+    },
+    "sub": {
+      "ar": "حماية Android عبر VPN محلي · Flutter / Kotlin / Next.js",
+      "en": "Android Local VPN Protection · Flutter / Kotlin / Next.js"
+    },
+    "views": "03",
+    "type": "vertical",
+    "aspect": "APP",
+    "poster": "./assets/projects/03-clearguard.jpg",
+    "link": "#contact",
+    "video": "https://assets.mixkit.co/videos/preview/mixkit-dj-playing-music-at-a-nightclub-41734-large.mp4"
+  },
+  {
+    "id": "04",
+    "title": {
+      "ar": "CommerceSpy",
+      "en": "CommerceSpy"
+    },
+    "sub": {
+      "ar": "إضافة استخبارات التجارة الإلكترونية · Chrome MV3",
+      "en": "E-commerce Intelligence Extension · Chrome MV3"
+    },
+    "views": "04",
+    "type": "design",
+    "aspect": "EXT",
+    "poster": "./assets/projects/04-commercespy.jpg",
+    "link": "#contact",
+    "video": "https://assets.mixkit.co/videos/preview/mixkit-fashion-model-posing-in-neon-light-39877-large.mp4"
+  },
+  {
+    "id": "05",
+    "title": {
+      "ar": "DocHaven",
+      "en": "DocHaven"
+    },
+    "sub": {
+      "ar": "مساحة مكتبية للهواتف بدعم العربية RTL · DOCX / XLSX / PDF",
+      "en": "Mobile Office Workspace (Arabic RTL) · DOCX / XLSX / PDF"
+    },
+    "views": "05",
+    "type": "vertical",
+    "aspect": "APP",
+    "poster": "./assets/projects/05-dochaven.jpg",
+    "link": "#contact",
+    "video": "https://assets.mixkit.co/videos/preview/mixkit-woman-posing-in-neon-light-41745-large.mp4"
+  },
+  {
+    "id": "06",
+    "title": {
+      "ar": "تطبيقات الخدمات الاجتماعية والمؤسسية",
+      "en": "Institutional & Social-Service Apps"
+    },
+    "sub": {
+      "ar": "خبرة موثقة (منذ 2017) · Laravel / Oracle / SQL Server",
+      "en": "Documented Experience (Since 2017) · Laravel / Oracle / SQL"
+    },
+    "views": "06",
+    "type": "vertical",
+    "aspect": "SYS",
+    "poster": "./assets/projects/06-institutional.jpg",
+    "link": "#contact",
+    "video": "https://assets.mixkit.co/videos/preview/mixkit-aerial-view-of-city-traffic-at-night-11-large.mp4"
+  },
+  {
+    "id": "07",
+    "title": {
+      "ar": "أنظمة المسح الميداني الإلكتروني",
+      "en": "Electronic Field-Survey Solutions"
+    },
+    "sub": {
+      "ar": "خبرة موثقة · جمع البيانات والتدريب والنسخ الاحتياطي",
+      "en": "Documented · Field Surveys, Training & Backups"
+    },
+    "views": "07",
+    "type": "vertical",
+    "aspect": "SYS",
+    "poster": "./assets/projects/07-field-survey.jpg",
+    "link": "#contact",
+    "video": "https://assets.mixkit.co/videos/preview/mixkit-sports-car-driving-in-the-city-at-night-41566-large.mp4"
+  },
+  {
+    "id": "08",
+    "title": {
+      "ar": "مبادرات الذكاء الاصطناعي والحلول الرقمية",
+      "en": "AI & Digital Solutions Initiatives"
+    },
+    "sub": {
+      "ar": "رصد 360 · إطار بحث علمي متعدد الوكلاء · AN Digital",
+      "en": "Rasd 360 · Multi-Agent Research · AN Digital"
+    },
+    "views": "08",
+    "type": "design",
+    "aspect": "POC",
+    "poster": "./assets/projects/08-initiatives.jpg",
+    "link": "#contact",
+    "video": "https://assets.mixkit.co/videos/preview/mixkit-chef-preparing-a-dish-in-a-restaurant-kitchen-41755-large.mp4"
+  }
+]

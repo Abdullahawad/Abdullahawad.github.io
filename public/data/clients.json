@@ -1,0 +1,104 @@
+{
+  "watermark": "SYSTEMS",
+  "items": [
+    {
+      "type": "shot",
+      "wave": 2,
+      "span": "",
+      "title": { "ar": "NALMIO / بُشراكم", "en": "NALMIO / BOSHRakom" },
+      "img": "./assets/projects/01-nalmio.jpg",
+      "link": "#work"
+    },
+    {
+      "type": "shot",
+      "wave": 1,
+      "span": "",
+      "title": { "ar": "AI Revenue Agent", "en": "AI Revenue Agent" },
+      "img": "./assets/projects/02-ai-agent.jpg",
+      "link": "#work"
+    },
+    {
+      "type": "shot",
+      "wave": 1,
+      "span": "",
+      "title": { "ar": "CLEARGuard (Android VPN)", "en": "CLEARGuard (Android VPN)" },
+      "img": "./assets/projects/03-clearguard.jpg",
+      "link": "#work"
+    },
+    {
+      "type": "shot",
+      "wave": 2,
+      "span": "",
+      "title": { "ar": "CommerceSpy (Chrome MV3)", "en": "CommerceSpy (Chrome MV3)" },
+      "img": "./assets/projects/04-commercespy.jpg",
+      "link": "#work"
+    },
+    {
+      "type": "shot",
+      "wave": 1,
+      "span": "tall",
+      "title": { "ar": "DocHaven (Arabic RTL)", "en": "DocHaven (Arabic RTL)" },
+      "img": "./assets/projects/05-dochaven.jpg",
+      "link": "#work"
+    },
+    {
+      "type": "bento",
+      "wave": 0,
+      "cards": [
+        {
+          "num": "01",
+          "title": { "ar": "NALMIO / بُشراكم", "en": "NALMIO / BOSHRakom" },
+          "sub": { "ar": "تنفيذ متقدم · تواصل مؤسسي", "en": "Advanced Implementation" },
+          "img": "./assets/projects/01-nalmio.jpg",
+          "link": "#work"
+        },
+        {
+          "num": "02",
+          "title": { "ar": "AI Revenue Agent", "en": "AI Revenue Agent" },
+          "sub": { "ar": "تطوير متقدم · Multi-Tenant", "en": "Advanced Dev · Multi-Tenant" },
+          "img": "./assets/projects/02-ai-agent.jpg",
+          "link": "#work"
+        },
+        {
+          "num": "03",
+          "title": { "ar": "CLEARGuard", "en": "CLEARGuard" },
+          "sub": { "ar": "Flutter · Kotlin · Next.js", "en": "Flutter · Kotlin · Next.js" },
+          "img": "./assets/projects/03-clearguard.jpg",
+          "link": "#work"
+        }
+      ]
+    },
+    {
+      "type": "shot",
+      "wave": 1,
+      "span": "tall",
+      "title": { "ar": "تطبيقات الخدمات المؤسسية", "en": "Institutional Service Apps" },
+      "img": "./assets/projects/06-institutional.jpg",
+      "link": "#work"
+    },
+    {
+      "type": "shot",
+      "wave": 2,
+      "span": "wide",
+      "title": { "ar": "أنظمة المسح الميداني الإلكتروني", "en": "Electronic Field-Survey Solutions" },
+      "img": "./assets/projects/07-field-survey.jpg",
+      "link": "#work"
+    },
+    {
+      "type": "cta",
+      "wave": 0,
+      "span": "",
+      "title": { "ar": "هل لديك فرصة أو مشروع؟", "en": "Have a Role or Project?" },
+      "sub": { "ar": "تواصل معي", "en": "Contact Me" },
+      "link": "#contact"
+    },
+    {
+      "type": "shot",
+      "wave": 2,
+      "span": "wide",
+      "title": { "ar": "رصد 360 · AN Digital · البحث العلمي متعدد الوكلاء", "en": "Rasd 360 · AN Digital · Multi-Agent Research" },
+      "img": "./assets/projects/08-initiatives.jpg",
+      "link": "#work"
+    }
+  ]
+}

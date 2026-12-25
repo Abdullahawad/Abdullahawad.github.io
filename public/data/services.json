@@ -1,0 +1,154 @@
+[
+  {
+    "num": "01",
+    "title": { "ar": "تطوير تطبيقات الويب والخلفية", "en": "Web & Backend Engineering" },
+    "desc": {
+      "ar": "بناء منصات ويب مؤسسية وواجهات API موثوقة باستخدام PHP وLaravel وReact وNext.js وTypeScript.",
+      "en": "Building institutional web platforms and reliable REST APIs using PHP, Laravel, React, Next.js, and TypeScript."
+    },
+    "price": "Laravel",
+    "showCardPrice": true,
+    "tagLeft": "API",
+    "tagRight": "WEB",
+    "img": "./assets/projects/01-nalmio.jpg",
+    "iconPath": "M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6zM4 10h16M8 14h2M12 14h4",
+    "chips": {
+      "ar": ["PHP / Laravel", "React / Next.js", "REST APIs", "إدارة المواقع"],
+      "en": ["PHP / Laravel", "React / Next.js", "REST APIs", "Website Ops"]
+    },
+    "sampleWorks": [0, 5]
+  },
+  {
+    "num": "02",
+    "title": { "ar": "تطوير تطبيقات الهواتف الذكية", "en": "Mobile App Development" },
+    "desc": {
+      "ar": "تطبيقات عملية للهواتف باستخدام Dart وFlutter مع دعم العربية RTL والتكامل مع مكونات Android/Kotlin.",
+      "en": "Practical mobile apps using Dart and Flutter with Arabic RTL support and Android/Kotlin integration."
+    },
+    "price": "Flutter",
+    "showCardPrice": true,
+    "tagLeft": "FLUTTER",
+    "tagRight": "KOTLIN",
+    "img": "./assets/projects/05-dochaven.jpg",
+    "iconPath": "M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zM12 18h.01",
+    "chips": {
+      "ar": ["Dart / Flutter", "Android / Kotlin", "دعم RTL", "تطبيقات المسح الميداني"],
+      "en": ["Dart / Flutter", "Android / Kotlin", "Arabic RTL", "Field-Survey Apps"]
+    },
+    "sampleWorks": [2, 4]
+  },
+  {
+    "num": "03",
+    "title": { "ar": "قواعد البيانات والنسخ الاحتياطي", "en": "Databases, Backup & Recovery" },
+    "desc": {
+      "ar": "تصميم وتنفيذ وصيانة قواعد بيانات Oracle وSQL Server وFirebase مع خطط نسخ احتياطي واستعادة تقلل مخاطر فقدان البيانات.",
+      "en": "Design, implementation, and maintenance of Oracle, SQL Server, and Firebase databases with backup and recovery procedures."
+    },
+    "price": "Oracle / SQL",
+    "showCardPrice": false,
+    "tagLeft": "BACKUP",
+    "tagRight": "RECOVERY",
+    "img": "./assets/projects/06-institutional.jpg",
+    "iconPath": "M12 3c-4.4 0-8 1.3-8 3v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6c0-1.7-3.6-3-8-3zM4 12c0 1.7 3.6 3 8 3s8-1.3 8-3M4 6c0 1.7 3.6 3 8 3s8-1.3 8-3",
+    "chips": {
+      "ar": ["Oracle Database", "SQL Server", "Firebase", "النسخ الاحتياطي والاستعادة"],
+      "en": ["Oracle Database", "SQL Server", "Firebase", "Disaster Recovery"]
+    },
+    "sampleWorks": [5, 6]
+  },
+  {
+    "num": "04",
+    "title": { "ar": "تشغيل وصيانة أنظمة تقنية المعلومات", "en": "IT Operations & Support" },
+    "desc": {
+      "ar": "تشخيص الأعطال الجذرية، صيانة أجهزة الحاسوب والأنظمة، ودعم استمرارية العمل وجودة الخدمات التقنية.",
+      "en": "Root-cause troubleshooting, hardware/OS maintenance, and operational reliability for business-critical systems."
+    },
+    "price": "IT Ops",
+    "showCardPrice": false,
+    "tagLeft": "ISSUE",
+    "tagRight": "RESOLVED",
+    "img": "./assets/projects/07-field-survey.jpg",
+    "iconPath": "M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z",
+    "chips": {
+      "ar": ["تحليل الأسباب الجذرية", "صيانة الأنظمة", "دعم المستخدمين", "استمرارية العمل"],
+      "en": ["Root-Cause Analysis", "OS/Device Support", "User Support", "Service Continuity"]
+    },
+    "sampleWorks": [6]
+  },
+  {
+    "num": "05",
+    "title": { "ar": "أمن المعلومات والشبكات وVPN", "en": "InfoSec, Networking & VPN" },
+    "desc": {
+      "ar": "إدارة صلاحيات الوصول، الاتصال الآمن عبر VPN، حماية الأجهزة الطرفية، ومراقبة التهديدات السيبرانية.",
+      "en": "User access rights, VPN connectivity, endpoint protection (antivirus/firewall), and cyber-threat monitoring."
+    },
+    "price": "Security",
+    "showCardPrice": false,
+    "tagLeft": "THREAT",
+    "tagRight": "PROTECTED",
+    "img": "./assets/projects/03-clearguard.jpg",
+    "iconPath": "M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z",
+    "chips": {
+      "ar": ["صلاحيات الوصول", "VPN", "Endpoint Protection", "DNS-over-HTTPS"],
+      "en": ["Access Rights", "VPN Access", "Endpoint Security", "DNS-over-HTTPS"]
+    },
+    "sampleWorks": [2]
+  },
+  {
+    "num": "06",
+    "title": { "ar": "الأتمتة وحلول الذكاء الاصطناعي", "en": "AI Workflows & Automation" },
+    "desc": {
+      "ar": "توظيف الذكاء الاصطناعي وبوتات المحادثة وWebhooks لبناء مسارات استقبال وحجوزات وتحويل بشري منظم.",
+      "en": "Leveraging AI tools, Telegram/WhatsApp bots, webhooks, and agent-based workflows for structured automation."
+    },
+    "price": "AI Agents",
+    "showCardPrice": false,
+    "tagLeft": "MANUAL",
+    "tagRight": "AI FLOW",
+    "img": "./assets/projects/02-ai-agent.jpg",
+    "iconPath": "M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83",
+    "chips": {
+      "ar": ["Telegram / WhatsApp Bots", "Webhooks", "Multi-Tenant", "Human Handoff"],
+      "en": ["Bot Workflows", "Webhooks", "Multi-Tenant", "Human Handoff"]
+    },
+    "sampleWorks": [0, 1]
+  },
+  {
+    "num": "07",
+    "title": { "ar": "إضافات المتصفح وأدوات البحث", "en": "Browser Extensions & Research" },
+    "desc": {
+      "ar": "تصميم إضافات Chrome وفق Manifest V3 بمعالجة محلية أولاً لدعم البحث وتحليل المنافسة والأسعار.",
+      "en": "Designing Chrome Manifest V3 extensions with local-first processing for product discovery and competitive research."
+    },
+    "price": "MV3",
+    "showCardPrice": false,
+    "tagLeft": "RESEARCH",
+    "tagRight": "INSIGHT",
+    "img": "./assets/projects/04-commercespy.jpg",
+    "iconPath": "M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 6a4 4 0 1 1-4 4 4 4 0 0 1 4-4z",
+    "chips": {
+      "ar": ["Manifest V3", "Local-First", "تحليل المنافسة", "أدوات التجارة"],
+      "en": ["Manifest V3", "Local-First", "Competitive Intel", "E-commerce"]
+    },
+    "sampleWorks": [3]
+  },
+  {
+    "num": "08",
+    "title": { "ar": "تنسيق المشاريع والتدريب التقني", "en": "Project Coordination & Training" },
+    "desc": {
+      "ar": "تنسيق تسليم المشاريع البرمجية، إعداد المواد التدريبية، الإشراف على مراكز التدريب وتقييم المتدربين.",
+      "en": "Coordinating software delivery, training materials, training-centre operations, and trainee evaluation."
+    },
+    "price": "Delivery",
+    "showCardPrice": false,
+    "tagLeft": "PLAN",
+    "tagRight": "DELIVERED",
+    "img": "./assets/projects/08-initiatives.jpg",
+    "iconPath": "M9 11l3 3L22 4M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11",
+    "chips": {
+      "ar": ["تنسيق المشاريع", "مواد تدريبية", "تقييم المتدربين", "تنظيم سير العمل"],
+      "en": ["Project Delivery", "Training Materials", "Trainee Evaluation", "Workflows"]
+    },
+    "sampleWorks": [5, 6]
+  }
+]

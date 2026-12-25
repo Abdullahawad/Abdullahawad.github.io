@@ -1,0 +1,64 @@
+{
+  "theme": {
+    "defaultMode": "dark",
+    "defaultLang": "ar",
+    "accentColor": "#ff7530",
+    "accentSecondary": "#ff985a",
+    "pageBgDark": "#292929",
+    "pageBgDeepDark": "#1c1c1c",
+    "pageFgDark": "#f5f3f1",
+    "pageBgLight": "#f3f2ee",
+    "pageFgLight": "#181818",
+    "fontArabic": "Cairo",
+    "fontLatin": "Inter",
+    "fontMono": "JetBrains Mono",
+    "glassRadius": 31,
+    "glassBlur": 57,
+    "logoSvgViewBox": "0 0 240 99.7",
+    "logoSvgPath": "M64,0.2 L88,0.2 L132,99.5 L105,99.5 L76,30 L29,99.5 L0,99.5 Z M55,67 L87,67 L95,85 L43,85 Z M142,0.2 L166,0.2 L166,99.5 L142,99.5 Z M216,0.2 L240,0.2 L240,99.5 L216,99.5 Z M171,40 L211,40 L211,60 L171,60 Z"
+  },
+  "sections": {
+    "featuredWork": true,
+    "allWork": true,
+    "services": true,
+    "showreel": true,
+    "process": true,
+    "clients": true,
+    "store": false,
+    "about": true,
+    "contact": true,
+    "aiStudioNav": true
+  },
+  "media": {
+    "heroCutout": "./assets/abdullah-horse-cutout1.png",
+    "heroCutoutFallback": "./assets/abdullah-horse-cutout1.png",
+    "studioBgImage": "https://www.alisharif.pro/images/studio-room-orange.png",
+    "mobileHeroCamera": "./assets/mobile-laptop.png",
+    "aboutPortrait": "./assets/abdullah-horse-cutout1.png",
+    "showreelVideo": "https://assets.mixkit.co/videos/preview/mixkit-video-editing-on-a-computer-screen-41762-large.mp4",
+    "showreelStrip": [
+      "./assets/projects/01-nalmio.jpg",
+      "./assets/projects/02-ai-agent.jpg",
+      "./assets/projects/03-clearguard.jpg",
+      "./assets/projects/04-commercespy.jpg",
+      "./assets/projects/05-dochaven.jpg",
+      "./assets/projects/06-institutional.jpg",
+      "./assets/projects/07-field-survey.jpg",
+      "./assets/projects/08-initiatives.jpg"
+    ]
+  },
+  "contact": {
+    "whatsappNumber": "967772846289",
+    "whatsappDisplay": "+967 77 284 6289",
+    "instagramHandle": "abunashoan3@gmail.com",
+    "instagramUrl": "mailto:abunashoan3@gmail.com",
+    "email": "abunashoan3@gmail.com",
+    "timezone": "Asia/Aden"
+  },
+  "stats": {
+    "totalViews": "8",
+    "projectsCount": "9+",
+    "clientsCount": "8",
+    "yearsCount": "2014"
+  }
+}

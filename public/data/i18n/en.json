@@ -1,0 +1,154 @@
+{
+  "meta": {
+    "pageTitle": "Abdullah Awad Alhathiq — Senior Software & IT Systems Engineer"
+  },
+  "brand": {
+    "name": "Abdullah Awad Alhathiq",
+    "nameEn": "ABDULLAH ALHATHIQ",
+    "role": "Senior Software & IT Systems Engineer",
+    "location": "Marib, Yemen · Open to KSA",
+    "cityUpper": "YEMEN · OPEN TO KSA"
+  },
+  "nav": {
+    "home": "Home",
+    "work": "Projects",
+    "services": "Skills",
+    "about": "About",
+    "store": "Store",
+    "aiStudio": "AI Solutions",
+    "signIn": "Contact",
+    "startProject": "Contact Me",
+    "megaVertical": "Apps & Institutional Systems",
+    "megaDesign": "Web Platforms & AI",
+    "megaAllWorks": "All Projects",
+    "megaFeaturedKicker": "FEATURED PROJECT",
+    "megaFeaturedTitle": "NALMIO / BOSHRakom",
+    "megaFeaturedSub": "Advanced Implementation · Beneficiary & Institutional Platform"
+  },
+  "hero": {
+    "avail": "Available for Roles & Consulting · Open to Relocation to KSA",
+    "line1Word1": "Reliable",
+    "line1Word2": "Software",
+    "line2Highlight": "Systems.",
+    "desc": "Software & IT Systems Engineer with 9+ years of documented experience since February 2017 across web & mobile development, database administration (Oracle, SQL Server, Firebase), IT operations, networking, and information security.",
+    "mobileRole": "Senior Software & IT Systems Engineer",
+    "primaryBtn": "View Projects",
+    "watchBtn": "Project Overview",
+    "stat1Label": "Years Documented",
+    "stat2Label": "Projects & Areas",
+    "stat3Label": "BSc Computer Science",
+    "pill1": "PHP / Laravel",
+    "pill2": "Flutter / Kotlin",
+    "pill3": "Oracle / SQL Server",
+    "pill4": "IT Ops / VPN / AI",
+    "scrollExplore": "Scroll to Explore"
+  },
+  "featured": {
+    "kicker": "02 / FEATURED PROJECTS",
+    "hWord1": "Documented",
+    "hWord2": "Software",
+    "hWord3": "& IT",
+    "hWord4": "Solutions.",
+    "sub": "Selected projects compiled from the CV and working draft, clearly distinguishing implemented work from pilots and concepts.",
+    "allBtn": "All Projects",
+    "viewsUnit": "Case",
+    "viewsPlatform": "Documented in Draft",
+    "watchWorkBtn": "View Details",
+    "exploreWorksBtn": "Explore Projects",
+    "livePreviewBadge": "DOC",
+    "autoPlayOn": "AUTO",
+    "autoPlayPaused": "PAUSED"
+  },
+  "gallery": {
+    "kicker": "ALL PROJECTS · PORTFOLIO",
+    "title": "Documented Projects & Experience.",
+    "sub": "Organized by domain (apps & institutional systems, web platforms & AI).",
+    "totalViewsLabel": "Total Documented Projects",
+    "filterAll": "All",
+    "filterVertical": "Apps & Systems",
+    "filterDesign": "Web & AI",
+    "cardPreview": "DOC",
+    "cardViewsSuffix": "Case"
+  },
+  "services": {
+    "kicker": "04 / CORE COMPETENCIES",
+    "hWord1": "Engineering",
+    "hWord2": "& IT",
+    "hWord3": "Operations",
+    "hWord4": "Skills.",
+    "sub": "Eight domains covering web and mobile development, databases, IT operations, information security, AI workflows, and training.",
+    "exploreBtn": "Contact Me",
+    "hint": "Click any domain card to view details and tools below.",
+    "startsFrom": "Stack",
+    "serviceLabel": "Domain",
+    "sampleWorksTitle": "Related Projects",
+    "orderBtn": "Discuss This Area",
+    "allDetailsBtn": "All Projects"
+  },
+  "showreel": {
+    "bannerTitle": "Overview of Projects & Technical Solutions.",
+    "badge": "PORTFOLIO 2026",
+    "duration": "00:01:30:00",
+    "modalHeader": "● PORTFOLIO 2026 — ABDULLAH ALHATHIQ",
+    "closeBtn": "✕ Close"
+  },
+  "process": {
+    "kicker": "05 / WORKFLOW",
+    "title": "From Development to Operations & Security.",
+    "step1Num": "01 · Development",
+    "step1Title": "Apps & Platforms",
+    "step1Desc": "Developing web and mobile apps (PHP/Laravel, Dart/Flutter), electronic field surveys, and institutional service systems.",
+    "step2Num": "02 · Data",
+    "step2Title": "Databases & Backup",
+    "step2Desc": "Designing and maintaining Oracle, SQL Server, and Firebase databases with backup and recovery procedures.",
+    "step3Num": "03 · Ops & Security",
+    "step3Title": "Networks, VPN & InfoSec",
+    "step3Desc": "Administering access rights, VPN connectivity, endpoint protection, and root-cause troubleshooting.",
+    "step4Num": "04 · Delivery",
+    "step4Title": "Coordination & Training",
+    "step4Desc": "Coordinating software delivery, training materials, training-centre operations, and trainee evaluation."
+  },
+  "clients": {
+    "kicker": "06 / DOMAINS & INITIATIVES",
+    "hWord1": "Practical",
+    "hWord2": "Work &",
+    "hWord3": "Documented",
+    "hWord4": "Projects."
+  },
+  "store": {
+    "kicker": "Store",
+    "title": "Disabled in this configuration.",
+    "desc": "",
+    "prod1Btn": "",
+    "prod2Btn": "",
+    "cartTitle": "Your Cart",
+    "cartEmpty": "Your cart is empty.",
+    "cartCheckout": "Checkout via WhatsApp"
+  },
+  "about": {
+    "kicker": "03 / ABOUT & EDUCATION",
+    "title": "Experience & Academic Qualifications.",
+    "bio": "Software & IT Systems Engineer with 9+ years of documented experience since February 2017. BSc in Computer Science, Hadramout University for Science and Technology (2014), English Language Diploma (2010), Computer Systems Certificate (2009).",
+    "quote": "“Note: project statuses and achievements are intentionally conservative and should be updated with verified evidence before external submission.”"
+  },
+  "contact": {
+    "kicker": "07 / CONTACT",
+    "title": "Let’s Discuss Roles or Projects.",
+    "sub": "Share details about the opportunity or technical project. Open to relocation to Saudi Arabia.",
+    "stepLabel": "Step",
+    "stepOf": "of 2",
+    "step1Heading": "Which domain would you like to discuss?",
+    "step2Heading": "Contact Details & Message",
+    "namePlaceholder": "Name / Organization",
+    "phonePlaceholder": "WhatsApp or Email",
+    "notesPlaceholder": "Share role details, project scope, or inquiry...",
+    "prevBtn": "Back",
+    "nextBtn": "Next",
+    "submitWaBtn": "Send via WhatsApp"
+  },
+  "footer": {
+    "timePrefix": "Local time (Yemen)",
+    "availSuffix": "Open to opportunities & relocation to KSA",
+    "backToTop": "Back to Top · 00:00:00:00 ↑"
+  }
+}
